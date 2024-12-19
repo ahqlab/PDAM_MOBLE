@@ -2,11 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/SmartFoundationConstructionForSNB.iml" filepath="$PROJECT_DIR$/.idea/modules/SmartFoundationConstructionForSNB.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.androidTest.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.main.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/pdam_sdb.iml" filepath="$PROJECT_DIR$/.idea/modules/pdam_sdb.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/pdam_sdb.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/pdam_sdb.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/pdam_sdb.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/pdam_sdb.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/pdam_sdb.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/pdam_sdb.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/pdam_sdb.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/pdam_sdb.app.unitTest.iml" />
     </modules>
   </component>
 </project>
