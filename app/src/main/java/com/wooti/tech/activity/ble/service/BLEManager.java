@@ -31,9 +31,6 @@ public class BLEManager {
     private Context context;
 
     private final static String TAG = "BLEMANAGER";
-
-
-
     
     public int mConnectionState = STATE_DISCONNECTED;
     public static final int STATE_DISCONNECTED = 0;
