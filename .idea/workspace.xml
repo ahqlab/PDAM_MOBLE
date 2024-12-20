@@ -23,14 +23,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ae7df8db-f89a-491e-9528-1854e0378930" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.gradle/6.7.1/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/6.7.1/fileHashes/fileHashes.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules/SmartFoundationConstructionForSNB.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.androidTest.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.main.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules/app/SmartFoundationConstructionForSNB.app.unitTest.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/src/main/java/com/wooti/tech/activity/ble/service/BLEManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/wooti/tech/activity/ble/service/BLEManager.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -2530,7 +2522,7 @@
     <property name="com.android.tools.idea.sqlite.queryhistory" value="SELECT * FROM TB_REPORT;&#10;SELECT * FROM TB_FALL_METER&#10;SELECT * FROM TB_FALL_METER;&#10;SELECT * FROM TB_PIECE;" />
     <property name="dart.analysis.tool.window.visible" value="false" />
     <property name="device.picker.selection" value="10.1_WXGA_Tablet_API_28" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../../SmartFoundationConstruction/SmartFoundationConstruction" />
     <property name="project.structure.last.edited" value="SDK Location" />
     <property name="project.structure.proportion" value="0.17" />
     <property name="project.structure.side.proportion" value="0.2" />

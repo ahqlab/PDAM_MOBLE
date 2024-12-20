@@ -33,7 +33,7 @@ public class BLEManager {
     private final static String TAG = "BLEMANAGER";
 
 
-    
+
     public int mConnectionState = STATE_DISCONNECTED;
     public static final int STATE_DISCONNECTED = 0;
     public static final int STATE_CONNECTING = 1;
