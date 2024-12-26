@@ -318,11 +318,6 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
                     if(isAdd(device)){
                          if(device.getName().contains("ED-BT")) {
-                            /*
-                            bleManager.connectToDevice(device);
-                            Log.e("HJLEE12", "ADD ED-BT: " + device.getName() + " : " + bleManager.getMapSize());
-                            */
-
                              bleManager.connectToDevice(device);
                          }else if(device.getName().contains("ED-SIMDO")){
                             bleManager.connectToDevice(device);
@@ -341,16 +336,26 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
     };
 
     private void calBalance(Float measureValue){
+        double balanceStandard = 0;
+        double bottomBarcodeM = 0;
+        double result = 0;
 
-        double balanceStandard = Double.parseDouble(binding.balanceStandard.getText().toString());
+        try{
 
-        double bottomBarcodeM = Double.parseDouble(binding.bottomBarcodeM.getText().toString());
+            balanceStandard = Double.parseDouble(binding.balanceStandard.getText().toString() != null ? binding.balanceStandard.getText().toString() : "0");
 
-        double result =  balanceStandard - measureValue - bottomBarcodeM;
+            bottomBarcodeM = Double.parseDouble(binding.bottomBarcodeM.getText().toString()  != null ? binding.bottomBarcodeM.getText().toString() : "0");
 
-        DecimalFormat form = new DecimalFormat("#.#");
-        
-        binding.balance.setText(form.format(result));
+            result =  balanceStandard - measureValue - bottomBarcodeM;
+
+            DecimalFormat form = new DecimalFormat("#.#");
+
+            binding.balance.setText(form.format(result));
+
+        }catch (Exception e){
+            e.printStackTrace();
+            Log.e("LEEHJ", "ERROR CATCH");
+        }
     }
 
     public boolean isAdd(BluetoothDevice device){
@@ -362,7 +367,6 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 flag = false;
             }
         }
-
         return flag;
     }
 
@@ -394,16 +398,18 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                             //WOORI
                             String rb = intent.getStringExtra(BLEManager.EXTRA_DATA);
                             gReadByte = gReadByte.concat(rb);
-                            Log.e("HJLEE", "gReadByte : " + gReadByte);
+                            Log.e("LEEHJ", "gReadByte : " + gReadByte);
                             if (gReadByte.contains("\r\n")) {
                                 String readByte = gReadByte;
-                                Log.e("HJLEE", "readByte : " + readByte);
+                                Log.e("LEEHJ", "readByte : " + readByte);
                                 gReadByte = "";
-                                //if (readByte.contains("#READ_START")) {
+                                if (!readByte.contains("#READ_START")) {
                                 //if (readByte.contains("#READ") && (readByte.split(",").length == 3)) {
-                                if (readByte.contains("#READ")) {
+                                //if (readByte.contains("#READ")) {
                                     String str[] = readByte.split(",");
                                     final float realValue = Float.parseFloat(str[1]) * 1000;
+
+                                    Log.e("LEEHJ", doingBalanceCheck  + " <<<");
 
                                     if(doingBalanceCheck){
                                         Log.e("LEEHJ", "CHECK");
@@ -415,6 +421,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                                         Log.e("LEEHJ", "realValue : " + realValue);
                                         return;
                                     }else{
+                                        //신규 잔량 계산 로직
                                         calBalance(realValue);
                                     }
 
@@ -431,8 +438,8 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                                         }
                                         setMeasureBtnBackgroudchange("green");
                                     } else {
-                                        Log.e("JHLEE" , "initValue " + initValue);
-                                        Log.e("JHLEE" , "realValue " + realValue);
+                                        Log.e("LEEHJ" , "initValue " + initValue);
+                                        Log.e("LEEHJ" , "realValue " + realValue);
                                         float cValue = initValue - realValue;
                                         if (cValue == 0) {
                                             if (dialog != null) {
