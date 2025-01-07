@@ -43,3 +43,17 @@ gen-external-apklibs
 # with Android Studio 3.5.
 
 # End of https://www.toptal.com/developers/gitignore/api/android
+.idea/gradle.xml
+.idea/misc.xml
+.idea/workspace.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/workspace.xml
+.gradle/buildOutputCleanup/buildOutputCleanup.lock
+.gradle/buildOutputCleanup/cache.properties
+.gradle/buildOutputCleanup/outputFiles.bin
+.gradle/buildOutputCleanup/buildOutputCleanup.lock
+.gradle/buildOutputCleanup/cache.properties
+.gradle/buildOutputCleanup/outputFiles.bin
+.idea/workspace.xml
+local.properties
