@@ -317,9 +317,1207 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                     Log.e("HJLEE12", "SCAN중 : " + bleManager.getMap().size());
 
                     if(isAdd(device)){
-                         if(device.getName().contains("ED-BT")) {
-                             bleManager.connectToDevice(device);
-                         }else if(device.getName().contains("ED-SIMDO")){
+                        if(device.getName().contains("ED-BT")) {
+
+                            if(sharedBlueNo.equals("1")){
+                                if (device.getAddress().equals("DA:8F:72:48:F9:05")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("2")){
+                                if (device.getAddress().equals("D5:7A:35:0C:9F:A8")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("3")){
+                                if (device.getAddress().equals("D5:81:42:A6:97:A3")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("4")){
+                                if (device.getAddress().equals("E9:6D:41:30:49:AE")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("5")){
+                                if (device.getAddress().equals("E4:CA:9C:34:A2:F9")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("6")){
+                                if (device.getAddress().equals("E5:A8:D3:13:3B:7F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("7")){
+                                if (device.getAddress().equals("C8:F3:58:29:81:4F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("8")){
+                                if (device.getAddress().equals("D2:F5:DF:D3:FC:9B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("9")){
+                                if (device.getAddress().equals("E9:9B:9A:74:73:C1")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("10")){
+                                if (device.getAddress().equals("EC:45:25:5E:EE:F1")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("11")){
+                                if (device.getAddress().equals("E4:40:5C:37:AA:22")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("12")){
+                                if (device.getAddress().equals("CB:B9:AD:7F:02:08")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("13")){
+                                if (device.getAddress().equals("FE:19:EE:A0:50:59")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("14")){
+                                if (device.getAddress().equals("E2:DF:94:8B:5B:16")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("15")){
+                                if (device.getAddress().equals("D9:83:36:F9:A0:7B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("16")){
+                                if (device.getAddress().equals("E0:05:37:F9:8A:87")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("17")){
+                                if (device.getAddress().equals("C2:BF:10:B5:FB:9E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("18")){
+                                if (device.getAddress().equals("FA:C8:51:42:87:16")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("19")){
+                                if (device.getAddress().equals("ED:85:25:24:89:29")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("20")){
+                                if (device.getAddress().equals("F8:82:B5:37:6F:FE")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("21")){
+                                if (device.getAddress().equals("CE:4D:86:1E:DE:5D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("22")){
+                                if (device.getAddress().equals("C3:C9:14:AD:0D:3D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("23")){
+                                if (device.getAddress().equals("E4:0C:9D:B7:72:AC")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("24")){
+                                if (device.getAddress().equals("DC:89:21:13:C8:40")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("25")){
+                                if (device.getAddress().equals("D3:EB:81:BC:65:F3")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("26")){
+                                if (device.getAddress().equals("EF:F0:41:D6:A3:DD")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("27")){
+                                if (device.getAddress().equals("EE:A7:CB:58:06:04")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("28")){
+                                if (device.getAddress().equals("CD:E2:5F:EB:1B:5A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("29")){
+                                if (device.getAddress().equals("EA:2A:0D:EC:26:28")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("30")){
+                                if (device.getAddress().equals("D7:8F:33:DB:AF:85")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("31")){
+                                if (device.getAddress().equals("E6:BA:44:A4:C0:99")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("32")){
+                                if (device.getAddress().equals("DB:CF:E5:DB:9E:2F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("33")){
+                                if (device.getAddress().equals("C5:B8:C1:73:86:53")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("34")){
+                                if (device.getAddress().equals("C6:C5:C3:D9:5F:CE")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("35")){
+                                if (device.getAddress().equals("C2:1A:67:4F:39:35")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("36")){
+                                if (device.getAddress().equals("D6:8D:91:AF:27:BC")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("37")){
+                                if (device.getAddress().equals("DE:D6:96:57:D9:F8")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("38")){
+                                if (device.getAddress().equals("D6:03:FE:9C:31:86")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("39")){
+                                if (device.getAddress().equals("DD:D6:9B:3D:94:EE")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("40")){
+                                if (device.getAddress().equals("CE:6A:22:47:CB:AA")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("41")){
+                                if (device.getAddress().equals("E1:73:E7:75:81:C4")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("42")){
+                                if (device.getAddress().equals("F9:F3:8D:A3:B4:BB")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("43")){
+                                if (device.getAddress().equals("D1:AE:7A:E3:BA:78")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("44")){
+                                if (device.getAddress().equals("E3:11:D8:61:6B:F4")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("45")){
+                                if (device.getAddress().equals("C1:11:EC:FE:3C:71")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("46")){
+                                if (device.getAddress().equals("ED:FA:DF:FC:9B:AC")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("47")){
+                                if (device.getAddress().equals("E6:3E:5F:91:14:F7")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("48")){
+                                if (device.getAddress().equals("E5:83:7F:DD:CF:9E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("49")){
+                                if (device.getAddress().equals("CA:17:C7:78:03:B5")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("50")){
+                                if (device.getAddress().equals("DD:18:E6:62:BF:7B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("51")){
+                                if (device.getAddress().equals("EE:2B:C5:52:06:C4")){
+                                    Log.e("DTEST", "??");
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("52")){
+                                if (device.getAddress().equals("F7:E6:7B:23:4C:7F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("53")){
+                                if (device.getAddress().equals("C7:6E:29:2F:DB:9C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("54")){
+                                if (device.getAddress().equals("E9:F6:B4:FA:BA:F1")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("55")){
+                                if (device.getAddress().equals("D2:27:61:1F:B2:45")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("56")){
+                                if (device.getAddress().equals("C1:E9:E2:A2:96:94")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("57")){
+                                if (device.getAddress().equals("DD:A6:F9:25:C8:2D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("58")){
+                                if (device.getAddress().equals("D3:A9:EB:E6:43:89")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("59")){
+                                if (device.getAddress().equals("FD:67:78:8E:10:D9")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("60")){
+                                if (device.getAddress().equals("C5:22:FC:C3:93:EE")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("61")){
+                                if (device.getAddress().equals("E6:E6:17:B2:C7:72")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("62")){
+                                if (device.getAddress().equals("EC:4A:C9:42:D9:78")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("63")){
+                                if (device.getAddress().equals("C8:A8:11:3C:84:E0")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("64")){
+                                if (device.getAddress().equals("F1:33:2E:A6:17:45")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("65")){
+                                if (device.getAddress().equals("E1:64:70:4A:03:B6")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("66")){
+                                if (device.getAddress().equals("E9:63:E3:42:96:7A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("67")){
+                                if (device.getAddress().equals("FA:72:F8:72:2C:C7")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("68")){
+                                if (device.getAddress().equals("FC:9E:1A:A3:89:4C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("69")){
+                                if (device.getAddress().equals("F7:A6:55:7A:B6:BD")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("70")){
+                                if (device.getAddress().equals("E0:8F:70:40:D0:1F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("71")){
+                                if (device.getAddress().equals("D3:0F:21:42:6C:12")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("72")){
+                                if (device.getAddress().equals("DF:47:39:0A:96:69")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("73")){
+                                if (device.getAddress().equals("F9:A9:70:DE:BB:B9")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("74")){
+                                if (device.getAddress().equals("F3:D9:BC:54:0A:37")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("75")){
+                                if (device.getAddress().equals("DC:F2:E5:F5:AF:15")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("76")){
+                                if (device.getAddress().equals("C2:80:39:4D:60:0E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("77")){
+                                if (device.getAddress().equals("E7:B3:15:41:94:42")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("78")){
+                                if (device.getAddress().equals("F0:57:7A:60:8B:22")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("79")){
+                                if (device.getAddress().equals("E6:BF:E9:E5:D5:94")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("80")){
+                                if (device.getAddress().equals("C3:1E:C8:76:C9:89")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("81")){
+                                if (device.getAddress().equals("DC:CF:8C:04:94:90")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("82")){
+                                if (device.getAddress().equals("D9:C5:0E:77:70:20")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("83")){
+                                if (device.getAddress().equals("FE:91:75:DB:A8:6A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("84")){
+                                if (device.getAddress().equals("C0:50:01:C0:88:BC")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("85")){
+                                if (device.getAddress().equals("DA:54:08:28:8E:0E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("86")){
+                                if (device.getAddress().equals("CA:4B:D4:CF:47:D6")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("87")){
+                                if (device.getAddress().equals("F5:41:E6:88:D7:E5")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("88")){
+                                if (device.getAddress().equals("C7:DF:BD:D4:E4:E9")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("89")){
+                                if (device.getAddress().equals("EE:C2:2F:8C:07:FE")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("90")){
+                                if (device.getAddress().equals("F4:85:14:8E:69:15")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("91")){
+                                if (device.getAddress().equals("E0:9A:45:BF:BA:8E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("92")){
+                                if (device.getAddress().equals("F3:0A:F2:34:2C:3D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("93")){
+                                if (device.getAddress().equals("C9:CB:AC:C2:C8:36")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("94")){
+                                if (device.getAddress().equals("DF:15:80:83:A7:E9")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("95")){
+                                if (device.getAddress().equals("EE:85:5B:74:75:AF")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("96")){
+                                if (device.getAddress().equals("D6:45:01:C8:BA:5D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("97")){
+                                if (device.getAddress().equals("E2:56:65:66:38:2E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("98")){
+                                if (device.getAddress().equals("E6:4A:0C:08:84:A0")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("99")){
+                                if (device.getAddress().equals("C4:A7:01:94:EC:1E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("100")){
+                                if (device.getAddress().equals("DE:5D:47:56:6C:D3")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("101")){
+                                if (device.getAddress().equals("DA:95:F3:48:2A:D4")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("102")){
+                                if (device.getAddress().equals("F8:B9:C2:F3:DA:3E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("103")){
+                                if (device.getAddress().equals("F0:DB:CE:82:3B:8B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("104")){
+                                if (device.getAddress().equals("D5:6A:2E:D0:16:31")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("105")){
+                                if (device.getAddress().equals("F5:E5:C0:44:C8:09")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("106")){
+                                if (device.getAddress().equals("CB:A6:75:11:3B:39")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("107")){
+                                if (device.getAddress().equals("FD:C0:AA:64:08:E5")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("108")){
+                                if (device.getAddress().equals("D0:D4:34:70:03:E2")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("109")){
+                                if (device.getAddress().equals("DE:79:3F:D1:D5:88")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("110")){
+                                if (device.getAddress().equals("F8:9F:1A:80:5A:94")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("111")){
+                                if (device.getAddress().equals("C1:5B:DB:C4:3E:5C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("112")){
+                                if (device.getAddress().equals("F6:B1:B7:D8:2D:43")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("113")){
+                                if (device.getAddress().equals("E7:89:7E:78:2D:FE")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("114")){
+                                if (device.getAddress().equals("C0:AF:47:6F:C0:9F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("115")){
+                                if (device.getAddress().equals("CB:D8:26:53:B6:E0")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("116")){
+                                if (device.getAddress().equals("EB:3B:79:41:60:FD")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("117")){
+                                if (device.getAddress().equals("DF:79:BD:5E:85:BA")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("118")){
+                                if (device.getAddress().equals("E7:16:B6:04:D2:9F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("119")){
+                                if (device.getAddress().equals("C8:18:A2:DD:2E:C7")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("120")){
+                                if (device.getAddress().equals("CC:F8:A6:12:60:5F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("121")){
+                                if (device.getAddress().equals("F7:DF:22:32:DE:EA")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("122")){
+                                if (device.getAddress().equals("C7:F6:CC:A0:56:63")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("123")){
+                                if (device.getAddress().equals("D5:5F:44:D1:F1:D0")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("124")){
+                                if (device.getAddress().equals("CF:AA:E2:30:F5:6A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("125")){
+                                if (device.getAddress().equals("F6:D4:62:06:73:DC")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("126")){
+                                if (device.getAddress().equals("D9:93:60:07:DF:AD")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("127")){
+                                if (device.getAddress().equals("F0:01:52:59:82:C0")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("128")){
+                                if (device.getAddress().equals("EE:8B:94:FC:5D:1D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("129")){
+                                if (device.getAddress().equals("D8:91:6C:3E:C4:91")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("130")){
+                                if (device.getAddress().equals("CA:8C:66:E5:02:6A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("131")){
+                                if (device.getAddress().equals("C9:8D:7E:B9:91:29")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("132")){
+                                if (device.getAddress().equals("EF:B8:C9:84:B2:32")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("133")){
+                                if (device.getAddress().equals("C6:35:E9:37:58:7C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("134")){
+                                if (device.getAddress().equals("F7:AF:2D:6A:96:B4")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("135")){
+                                if (device.getAddress().equals("F6:C6:85:17:B8:3C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("136")){
+                                if (device.getAddress().equals("D8:83:A6:94:1D:A3")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("200")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:50")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("201")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:2E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("202")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:52")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("203")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:53")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("204")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:4E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("205")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:1A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("206")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:59")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("207")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:5D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("208")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:51")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("209")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:4F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("210")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:12")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("211")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:5C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("212")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:58")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("213")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:5A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("214")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:81")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("215")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:37")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("216")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:56")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("217")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:54")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("218")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:57")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("219")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:61")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("220")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:9F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("221")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:1C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("222")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:99")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("223")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:AB")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("224")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:8C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("225")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:9A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("226")){
+                                if(device.getAddress().equals("5C:F2:86:45:E3:FA")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("227")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:AD")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("228")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:91")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("229")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:A3")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("230")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:92")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("231")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:0B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("232")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:A4")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("233")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:9B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("234")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:95")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("235")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:B1")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("236")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:A8")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("237")){
+                                if(device.getAddress().equals("5C:F2:86:45:E3:FB")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("238")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:20")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("239")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:24")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("240")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:5B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("241")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:55")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("242")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:7B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("243")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:6E")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("244")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:66")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("245")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:68")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("246")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:65")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("247")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:6C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("248")){
+                                if(device.getAddress().equals("5C:F2:86:45:E9:92")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("249")){
+                                if(device.getAddress().equals("5C:F2:86:45:E8:6F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("250")){
+                                if(device.getAddress().equals("5C:F2:86:45:E7:28")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("251")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:84")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("252")){
+                                if(device.getAddress().equals("5C:F2:86:45:E9:A9")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("253")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:77")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("254")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:7A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("255")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:63")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("256")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:80")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("257")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:72")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("258")){
+                                if(device.getAddress().equals("5C:F2:86:45:E8:66")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("259")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:71")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("260")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:85")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("261")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:75")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("262")){
+                                if(device.getAddress().equals("5C:F2:86:45:E9:C6")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("263")){
+                                if(device.getAddress().equals("5C:F2:86:45:E8:51")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("264")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:6A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("265")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:93")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("266")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:EE")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("267")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:DA")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("268")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:3A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("269")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:2B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("270")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:1C")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("271")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:0F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("272")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:AA")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("273")){
+                                //else if(device.getAddress().equals("5C:F2:86:46:BF:95")){
+
+                                if(device.getAddress().equals("5C:F2:86:46:BF:FA")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("274")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:7D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("275")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:28")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("276")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:C1")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("277")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:E2")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("278")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:F0")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("279")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:E7")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("280")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:21")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("281")){
+                                //  else if(device.getAddress().equals("5C:F2:86:46:BF:80")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:F6")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("282")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:25")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("283")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:7D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("284")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:FC")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("285")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:86")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("286")){
+                                //else if(device.getAddress().equals("5C:F2:86:46:C0:23")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:1F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("287")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:8A")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("288")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:76")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("289")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:F1")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("290")){
+                                if(device.getAddress().equals("5C:F2:86:45:E9:8D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("291")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:8B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("292")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:60")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("293")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:9B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("294")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:17")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("295")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:69")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("296")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:0B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("297")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:2F")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("298")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:83")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("299")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:88")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("300")){
+                                if(device.getAddress().equals("5C:F2:86:46:BF:E3")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("301")){
+                                if(device.getAddress().equals("5C:F2:86:45:E9:7B")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("302")){
+                                if(device.getAddress().equals("5C:F2:86:45:E9:A3")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("303")){
+                                if(device.getAddress().equals("5C:F2:86:45:E4:89")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("304")){
+                                if(device.getAddress().equals("5C:F2:86:46:C0:1D")){
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("305")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:EC")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("306")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:81")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("307")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:77")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("308")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:20")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("309")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:D0")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("310")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:72")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("311")) {
+                                if (device.getAddress().equals("5C:F2:86:45:E9:BA")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("312")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:2A")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("313")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:DD")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("314")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:38")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("315")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:A0")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("316")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:B2")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("317")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:05")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("318")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:96")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("319")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:91")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("320")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:3F")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("321")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:B3")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("322")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:01")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("323")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:71")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }else if(sharedBlueNo.equals("324")) {
+                                if (device.getAddress().equals("5C:F2:86:45:E4:70")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("325")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:B5")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("326")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:7C")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("327")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:24")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("328")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:A3")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("329")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:AB")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("330")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:A6")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("331")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:A4")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("332")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:A2")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("333")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:D8")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("334")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:D3")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("335")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:FE")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("336")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:9B")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("337")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:A5")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("338")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:F4")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("339")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:B0")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("340")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:AC")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("341")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:F3")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("342")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:39")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("343")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:CB")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("344")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:DE")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("345")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:9E")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("346")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:9D")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("347")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:A7")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("348")) {
+                                if (device.getAddress().equals("5C:F2:86:46:C0:03")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("349")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:99")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("350")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:A5")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("351")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:86")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("352")) {
+                                if (device.getAddress().equals("5C:F2:86:46:BF:C3")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+                            else if(sharedBlueNo.equals("353")) {
+                                if (device.getAddress().equals("5C:F2:86:46:FC:93")) {
+                                    bleManager.connectToDevice(device);
+                                }
+                            }
+
+                            Log.e("LEEHJ", device.getAddress());
+                            bleManager.connectToDevice(device);
+                        }else if(device.getName().contains("ED-SIMDO")){
                             bleManager.connectToDevice(device);
                             Log.e("HJLEE12", "ADD ED-SIMDO: " + device.getName() + " : " + bleManager.getMapSize());
                         }else if(device.getName().contains("ED-DROP")) {
@@ -404,8 +1602,8 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                                 Log.e("LEEHJ", "readByte : " + readByte);
                                 gReadByte = "";
                                 if (!readByte.contains("#READ_START")) {
-                                //if (readByte.contains("#READ") && (readByte.split(",").length == 3)) {
-                                //if (readByte.contains("#READ")) {
+                                    //if (readByte.contains("#READ") && (readByte.split(",").length == 3)) {
+                                    //if (readByte.contains("#READ")) {
                                     String str[] = readByte.split(",");
                                     final float realValue = Float.parseFloat(str[1]) * 1000;
 
@@ -984,7 +2182,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 }else if(deviceName.contains("ED-SIMDO")){
                     binding.connectSimdoBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
                 }else
-                    if(deviceName.contains("ED-DROP")){
+                if(deviceName.contains("ED-DROP")){
                     binding.connectDropBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
                 }
             }
@@ -1059,8 +2257,8 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         //simdoMaxCount = 0;
         //천공깊이 원상태
         //binding.drillingDepth.setText("");
-        
-       // simdoResetCharacteristic();
+
+        // simdoResetCharacteristic();
 
         simdoMaxMeter = 0;
         simdoMaxCount = 0;
@@ -1147,8 +2345,8 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
     }
 
     public void disconnectBLE(View view){
-       // Toast.makeText(getApplicationContext(), "연결해제 테스트", Toast.LENGTH_SHORT).show();
-       // bleManager.disconnectBLE();
+        // Toast.makeText(getApplicationContext(), "연결해제 테스트", Toast.LENGTH_SHORT).show();
+        // bleManager.disconnectBLE();
         Toast.makeText(getApplicationContext(),"BLE status change", Toast.LENGTH_SHORT).show();
         //updateConnectionState(true);
         scanRunning = true;
@@ -1293,7 +2491,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         sharedPrefManager = SharedPrefManager.getInstance(ControllActivity.this);
 
         sharedBlueNo = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_BLUE_NO);
-       // sharedBlueNo = String.valueOf(33);
+        // sharedBlueNo = String.valueOf(33);
         if(Integer.parseInt(sharedBlueNo) >= Integer.parseInt("200")){
             bleVersion = "new";
         }else{
@@ -1324,7 +2522,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         internetTimerTask = new TimerTask() {
             @Override
             public void run() {
-               // Log.e("HJLEE", "internetTimerTask");
+                // Log.e("HJLEE", "internetTimerTask");
                 ControllActivity.this.runOnUiThread(new Runnable() { //이 부분 추가
                     public void run() {
                         internetStatus = NetworkStatus.getConnectivityStatus(getApplicationContext());
@@ -1453,7 +2651,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         changeEditTextMode(binding.fallStandardcm);
         changeEditTextMode(binding.drillingDepth);
         changeEditTextMode(binding.intrusionDepth);
-       // changeEditTextMode(binding.balance);
+        // changeEditTextMode(binding.balance);
 
         changeEditTextMode(binding.hammaT);
         changeEditTextMode(binding.fallMeter);
@@ -2058,7 +3256,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         });
 
         if(controllerVer == 1){
-                binding.pileNo.setOnFocusChangeListener(new View.OnFocusChangeListener() {
+            binding.pileNo.setOnFocusChangeListener(new View.OnFocusChangeListener() {
                 @Override
                 public void onFocusChange(View v, boolean hasFocus) {
                     if (hasFocus) {
@@ -2176,7 +3374,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         dbHandlerOfSndCount.deleteNotToday();
         binding.autoSpinner.setSelection(sharedPrefManager.getIntExtra(SharedPrefKeys.SHARED_AUTO_SPINNER_INDEX));
         binding.autoSpinnerSec.setSelection(sharedPrefManager.getIntExtra(SharedPrefKeys.SHARED_AUTO_SPINNER_SEC_INDEX));
-       // sharedPrefManager.getIntExtra(SharedPrefKeys.SHARED_AUTO_SPINNER_SEC_INDEX);
+        // sharedPrefManager.getIntExtra(SharedPrefKeys.SHARED_AUTO_SPINNER_SEC_INDEX);
 
         new CheckMissReportThread().start();
         //END onCreated
@@ -2317,7 +3515,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 });
             }
         }
-       // Log.e("HJLEE" , "connectedDevices.size() : " + enable);
+        // Log.e("HJLEE" , "connectedDevices.size() : " + enable);
        /* if(!enable){
             setBluetoothStatus(false, "ED-BT");
             setBluetoothStatus(false, "ED-SIMDO");
@@ -3969,24 +5167,24 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
         /**cameraDialog.show();
 
-        zeroBtn =(Button)cameraDialog.findViewById(R.id.stop);
-        cameraCloseBtn =(Button)cameraDialog.findViewById(R.id.close);
-        zeroBtn.setOnClickListener(new View.OnClickListener() {
+         zeroBtn =(Button)cameraDialog.findViewById(R.id.stop);
+         cameraCloseBtn =(Button)cameraDialog.findViewById(R.id.close);
+         zeroBtn.setOnClickListener(new View.OnClickListener() {
 
-            @Override
-            public void onClick(View v) {
-                cameraDialog.dismiss();
-                onClickBtnMeasure(v);
-            }
+        @Override
+        public void onClick(View v) {
+        cameraDialog.dismiss();
+        onClickBtnMeasure(v);
+        }
         });
 
-        cameraCloseBtn.setOnClickListener(new View.OnClickListener() {
+         cameraCloseBtn.setOnClickListener(new View.OnClickListener() {
 
-            @Override
-            public void onClick(View v) {
+        @Override
+        public void onClick(View v) {
 
-                cameraDialog.dismiss();
-            }
+        cameraDialog.dismiss();
+        }
         });**/
 
     }
@@ -4050,7 +5248,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                     errorMessagehandler.postDelayed(new Runnable() {
                         @Override
                         public void run() {
-                           //6초 후에 다이얼 로그가 떠있다면?
+                            //6초 후에 다이얼 로그가 떠있다면?
                             if (dialog.isShowing()) {
                                 //기존 다이얼 로그를 닫고
                                 dialog.dismiss();
@@ -4194,7 +5392,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                     countDownInterval = Integer.parseInt(binding.autoSpinnerSec.getSelectedItem().toString().replaceAll("초", "").trim()) * 1000;
                     millisInFuture = Integer.parseInt(binding.autoSpinner.getSelectedItem().toString().replaceAll("회", "").trim());
 
-                   Log.e("AUTOTEST", "countDownInterval : " + countDownInterval  +" , millisInFuture : "  + millisInFuture);
+                    Log.e("AUTOTEST", "countDownInterval : " + countDownInterval  +" , millisInFuture : "  + millisInFuture);
 
                     autoMeasureDialog = new AutoMeasureDialog(this, ControllActivity.this, millisInFuture , countDownInterval);
                     autoMeasureDialog.setCancelable(false);
