@@ -1,351 +1,351 @@
 -- Merging decision tree log ---
 manifest
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
-MERGED from [androidx.databinding:databinding-adapters:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d5c0968b4e8f9053bf48ac6650830bca\databinding-adapters-4.2.2\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.databinding:databinding-runtime:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\89df6a45eb8e94ec52158e5c5ae9a1a7\databinding-runtime-4.2.2\AndroidManifest.xml:17:1-22:12
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:2:1-61:12
-MERGED from [com.google.android.material:material:1.4.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\10046aad9e73cbf22653afacdcab8838\material-1.4.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\1d7e9fd91787b67e581a3c9368312805\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
-MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\20cb719c6e7f450c785cfe641873baec\appcompat-1.2.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\a51e1b63de109d5a073479324f6b9a1c\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\1e3214591e5f847e6b5b2333c34f548f\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\b93e2b8a7319b8231fdc1936a598b860\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.databinding:viewbinding:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\e100e1d87f3eab663026c1e722d50103\jetified-viewbinding-4.2.2\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\204d56b624e751e7990ccfa8a11e8889\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\0b72cca5aef8e2f071ebd052cd8ee1aa\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.transition:transition:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\53e075b3bec73fe3d64d75c20958e5c3\transition-1.2.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\022e86935ec8da08f293a834c7a9a4dc\jetified-appcompat-resources-1.2.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\f8265d5cb033aea9b3b2b59393038f53\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d9a1f9c79beb812a29c08dec8e929987\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\5511f57e160c7e247f5d805a7544c561\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.core:core-ktx:1.3.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\77247ef678e99616013c098ed548583d\jetified-core-ktx-1.3.2\AndroidManifest.xml:2:1-9:12
-MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\743d2645c3f1bb02b7a57f08f911970e\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.loader:loader:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\818f45328ee8f5b99bad88c27c6cc009\loader-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d36fb540275a3ffc163b383c0658378d\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9bcad8df747e7e541c668492e993a22d\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\b9a8ccdf08677e6ebe8a29448e9bae04\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.customview:customview:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\3438716bbde0c4ae93b6b3ca42413f5c\customview-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.activity:activity:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\2bd6b404abc619b7113462ddb7e38d41\jetified-activity-1.0.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.core:core:1.5.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\cc5e9dcdc56dc39042f72c501235e83f\core-1.5.0\AndroidManifest.xml:17:1-26:12
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9c1a19876166723a3f4a522f5e580c9e\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9f5395c9e2c4a1a11a43e64f5d81258c\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\815bb9272ee789daabc21bc15b42e2c3\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.print:print:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\f8503f66578d12caa389b09e1e5eca48\print-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\e3a7d3b723deff8b2b903c0665652c62\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\c9ce6976a0ee114a7df6a78a9d188526\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\750b7b3e6ba5087b346f6e90470bbb4c\core-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\8649d60e3e3b1c6cd478587450b96639\lifecycle-runtime-2.1.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\793aeea327d8b0368ff5df157d748988\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\5f3bd6e72d1ff1a4481f72926be3faad\jetified-savedstate-1.0.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\a81ff3a6f4fe4cdba627ce49c2369465\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\8b1826e082b884f9fc593d27a9580a45\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:17:1-24:12
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
+MERGED from [androidx.databinding:databinding-adapters:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\64c8fbb2cc72d6bd9776b990ef524b8e\transformed\databinding-adapters-4.2.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.databinding:databinding-runtime:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c74c7921343c4742ee68ede35946ea36\transformed\databinding-runtime-4.2.2\AndroidManifest.xml:17:1-22:12
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:2:1-61:12
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\48e214386ccbefed957e04de10233296\transformed\material-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\7712e85ebffa17f95c1c4dabba808c2c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e79177e39f3243be05a0493f7d859c4b\transformed\appcompat-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a124a8874cd1de40211cd4983ed8c5bd\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\ef12705820c5e8be75fe37b57c6d5852\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dc1b15a20b38aa856d99b28d5ebfa447\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.databinding:viewbinding:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dc959d34394af7707c2b31b2929dc7ba\transformed\jetified-viewbinding-4.2.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e829643972e4d2f96a69b2729529dced\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dee3e3e340cf48854e8defab8c821be5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\ee87aff67cca00b0e1c395cf0d7f57bd\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e9c78fbf0c34e4cb477efeacdf334a9d\transformed\jetified-appcompat-resources-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\edc12ff48a3e0634d007fbf351044311\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\704300f061a5b8a78d8d1f5f7d043eca\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3285fdb56edb7607c8a58f65d5df063b\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-ktx:1.3.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c2044e90089df42435dc28704faa8a79\transformed\jetified-core-ktx-1.3.2\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\158fb58f0b5fb6c52f089a0b60251874\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\7e1b2556a7ae53e884975e6afd0fa144\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\5fff693aac4185d47c3dd6e71eaed1bc\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\0341ad2529824c3d19af5df2c632351f\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a6eeef0ef35339ce5e9a3a08918a9973\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a7dba0face281a7885a8e5b1b2ed2f3f\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3e8b15af8b41305f65392966b0441a78\transformed\jetified-activity-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.5.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\00023e0b1cf8efd79c5635a4f0a61ac7\transformed\core-1.5.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\d2378495ee1d57586301966b3ea744cf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\f30972413fb8a9c0c266fb2a3f2b7899\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\994b9a7a9d910ce166f3a31cd47313ea\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\cdf86e6e091445897d03726fcb093279\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c2cf625b760e597bc25fbf42bbd8f6c2\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\570e0b78dbf8c54f4e5708ada042f650\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\74854dea560f317357c2d7ec61e8a2ad\transformed\core-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\cf119995c584564909a2eedc01ca1e29\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\4eb3440316e9f2572b9c51d9090949b8\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\1b08f605ca8413399ccb36ae0d47c331\transformed\jetified-savedstate-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a128fbcea95755240ac6a3f041cd75d5\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\5f7bef3805708393b709bdeacc1c9b6c\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:17:1-24:12
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
 	package
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:4:5-29
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:4:5-29
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
 	android:versionName
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
 	xmlns:tools
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:3:5-51
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:3:5-51
 	android:versionCode
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:1-58:12
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:1-58:12
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
 	xmlns:android
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:2:11-69
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:2:11-69
 uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:6:5-79
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:6:5-79
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:6:22-76
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:6:22-76
 uses-permission#android.permission.INTERNET
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:7:5-67
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:7:5-67
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:7:22-64
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:7:22-64
 uses-feature#android.hardware.bluetooth_le
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:9:5-11:35
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:9:5-11:35
 	android:required
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:11:9-32
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:11:9-32
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:10:9-53
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:10:9-53
 uses-permission#android.permission.BLUETOOTH
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:13:5-68
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:10:5-12:36
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:10:5-12:36
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:13:5-68
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:10:5-12:36
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:10:5-12:36
 	android:required
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:12:9-33
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:12:9-33
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:13:22-65
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:13:22-65
 uses-permission#android.permission.BLUETOOTH_ADMIN
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:14:5-74
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:13:5-15:36
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:13:5-15:36
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:14:5-74
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:13:5-15:36
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:13:5-15:36
 	android:required
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:15:9-33
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:15:9-33
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:14:22-71
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:14:22-71
 uses-permission#android.permission.VIBRATE
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:15:5-66
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:15:5-66
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:15:22-63
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:15:22-63
 uses-permission#android.permission.ACCESS_FINE_LOCATION
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:16:5-78
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:16:5-78
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:16:22-76
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:16:22-76
 uses-permission#android.permission.ACCESS_COARSE_LOCATION
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:17:5-81
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:17:5-81
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:17:5-81
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:17:5-81
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:17:5-81
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:17:5-81
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:17:22-78
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:17:22-78
 application
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:20:5-56:19
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:19:5-59:19
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:19:5-59:19
-MERGED from [com.google.android.material:material:1.4.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\10046aad9e73cbf22653afacdcab8838\material-1.4.0\AndroidManifest.xml:22:5-20
-MERGED from [com.google.android.material:material:1.4.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\10046aad9e73cbf22653afacdcab8838\material-1.4.0\AndroidManifest.xml:22:5-20
-MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\1d7e9fd91787b67e581a3c9368312805\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
-MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\1d7e9fd91787b67e581a3c9368312805\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
-MERGED from [androidx.core:core:1.5.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\cc5e9dcdc56dc39042f72c501235e83f\core-1.5.0\AndroidManifest.xml:24:5-89
-MERGED from [androidx.core:core:1.5.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\cc5e9dcdc56dc39042f72c501235e83f\core-1.5.0\AndroidManifest.xml:24:5-89
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9c1a19876166723a3f4a522f5e580c9e\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9c1a19876166723a3f4a522f5e580c9e\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:20:5-56:19
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:19:5-59:19
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:19:5-59:19
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\48e214386ccbefed957e04de10233296\transformed\material-1.4.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\48e214386ccbefed957e04de10233296\transformed\material-1.4.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\7712e85ebffa17f95c1c4dabba808c2c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\7712e85ebffa17f95c1c4dabba808c2c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.core:core:1.5.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\00023e0b1cf8efd79c5635a4f0a61ac7\transformed\core-1.5.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.5.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\00023e0b1cf8efd79c5635a4f0a61ac7\transformed\core-1.5.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\d2378495ee1d57586301966b3ea744cf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\d2378495ee1d57586301966b3ea744cf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
 	android:appComponentFactory
-		ADDED from [androidx.core:core:1.5.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\cc5e9dcdc56dc39042f72c501235e83f\core-1.5.0\AndroidManifest.xml:24:18-86
+		ADDED from [androidx.core:core:1.5.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\00023e0b1cf8efd79c5635a4f0a61ac7\transformed\core-1.5.0\AndroidManifest.xml:24:18-86
 	android:supportsRtl
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:25:9-35
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:25:9-35
 	android:label
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:23:9-42
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:23:9-42
 	android:roundIcon
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:24:9-54
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:24:9-54
 	android:icon
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:22:9-43
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:22:9-43
 	android:allowBackup
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:21:9-35
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:21:9-35
 	android:theme
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:26:9-40
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:26:9-40
 	android:usesCleartextTraffic
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:27:9-44
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:27:9-44
 activity#com.wooti.tech.activity.BleTestActivity
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:28:9-32:20
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:28:9-32:20
 	android:windowSoftInputMode
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:30:13-65
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:30:13-65
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:29:13-53
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:29:13-53
 activity#com.wooti.tech.activity.main.MainActivity
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:33:9-41:20
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:33:9-41:20
 	android:windowSoftInputMode
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:35:13-65
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:35:13-65
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:34:13-55
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:34:13-55
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:36:13-40:29
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:36:13-40:29
 action#android.intent.action.MAIN
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:37:17-69
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:37:17-69
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:37:25-66
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:37:25-66
 category#android.intent.category.LAUNCHER
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:39:17-77
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:39:17-77
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:39:27-74
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:39:27-74
 activity#com.wooti.tech.activity.controll.ControllActivity
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:42:9-45:15
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:42:9-45:15
 	android:windowSoftInputMode
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:44:13-55
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:44:13-55
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:43:13-63
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:43:13-63
 receiver#com.wooti.tech.receiver.NetworkReceiver
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:47:9-55:20
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:47:9-55:20
 	android:enabled
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:49:13-35
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:49:13-35
 	android:exported
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:50:13-37
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:50:13-37
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:48:13-67
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:48:13-67
 intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE+action:name:android.net.wifi.STATE_CHANGE
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:51:13-54:29
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:51:13-54:29
 	android:priority
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:51:28-50
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:51:28-50
 action#android.net.conn.CONNECTIVITY_CHANGE
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:52:17-79
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:52:17-79
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:52:25-76
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:52:25-76
 action#android.net.wifi.STATE_CHANGE
-ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:53:17-72
+ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:53:17-72
 	android:name
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:53:25-69
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:53:25-69
 uses-sdk
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-MERGED from [androidx.databinding:databinding-adapters:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d5c0968b4e8f9053bf48ac6650830bca\databinding-adapters-4.2.2\AndroidManifest.xml:20:5-44
-MERGED from [androidx.databinding:databinding-adapters:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d5c0968b4e8f9053bf48ac6650830bca\databinding-adapters-4.2.2\AndroidManifest.xml:20:5-44
-MERGED from [androidx.databinding:databinding-runtime:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\89df6a45eb8e94ec52158e5c5ae9a1a7\databinding-runtime-4.2.2\AndroidManifest.xml:20:5-44
-MERGED from [androidx.databinding:databinding-runtime:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\89df6a45eb8e94ec52158e5c5ae9a1a7\databinding-runtime-4.2.2\AndroidManifest.xml:20:5-44
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:6:5-8:41
-MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:6:5-8:41
-MERGED from [com.google.android.material:material:1.4.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\10046aad9e73cbf22653afacdcab8838\material-1.4.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.material:material:1.4.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\10046aad9e73cbf22653afacdcab8838\material-1.4.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\1d7e9fd91787b67e581a3c9368312805\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
-MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\1d7e9fd91787b67e581a3c9368312805\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
-MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\20cb719c6e7f450c785cfe641873baec\appcompat-1.2.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\20cb719c6e7f450c785cfe641873baec\appcompat-1.2.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\a51e1b63de109d5a073479324f6b9a1c\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\a51e1b63de109d5a073479324f6b9a1c\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\1e3214591e5f847e6b5b2333c34f548f\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\1e3214591e5f847e6b5b2333c34f548f\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\b93e2b8a7319b8231fdc1936a598b860\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\b93e2b8a7319b8231fdc1936a598b860\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.databinding:viewbinding:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\e100e1d87f3eab663026c1e722d50103\jetified-viewbinding-4.2.2\AndroidManifest.xml:20:5-44
-MERGED from [androidx.databinding:viewbinding:4.2.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\e100e1d87f3eab663026c1e722d50103\jetified-viewbinding-4.2.2\AndroidManifest.xml:20:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\204d56b624e751e7990ccfa8a11e8889\cardview-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\204d56b624e751e7990ccfa8a11e8889\cardview-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\0b72cca5aef8e2f071ebd052cd8ee1aa\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\0b72cca5aef8e2f071ebd052cd8ee1aa\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.transition:transition:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\53e075b3bec73fe3d64d75c20958e5c3\transition-1.2.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.transition:transition:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\53e075b3bec73fe3d64d75c20958e5c3\transition-1.2.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\022e86935ec8da08f293a834c7a9a4dc\jetified-appcompat-resources-1.2.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\022e86935ec8da08f293a834c7a9a4dc\jetified-appcompat-resources-1.2.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\f8265d5cb033aea9b3b2b59393038f53\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\f8265d5cb033aea9b3b2b59393038f53\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d9a1f9c79beb812a29c08dec8e929987\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d9a1f9c79beb812a29c08dec8e929987\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\5511f57e160c7e247f5d805a7544c561\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\5511f57e160c7e247f5d805a7544c561\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.core:core-ktx:1.3.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\77247ef678e99616013c098ed548583d\jetified-core-ktx-1.3.2\AndroidManifest.xml:5:5-7:41
-MERGED from [androidx.core:core-ktx:1.3.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\77247ef678e99616013c098ed548583d\jetified-core-ktx-1.3.2\AndroidManifest.xml:5:5-7:41
-MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\743d2645c3f1bb02b7a57f08f911970e\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\743d2645c3f1bb02b7a57f08f911970e\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.loader:loader:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\818f45328ee8f5b99bad88c27c6cc009\loader-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\818f45328ee8f5b99bad88c27c6cc009\loader-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d36fb540275a3ffc163b383c0658378d\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\d36fb540275a3ffc163b383c0658378d\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9bcad8df747e7e541c668492e993a22d\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9bcad8df747e7e541c668492e993a22d\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\b9a8ccdf08677e6ebe8a29448e9bae04\viewpager-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\b9a8ccdf08677e6ebe8a29448e9bae04\viewpager-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.customview:customview:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\3438716bbde0c4ae93b6b3ca42413f5c\customview-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.customview:customview:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\3438716bbde0c4ae93b6b3ca42413f5c\customview-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\2bd6b404abc619b7113462ddb7e38d41\jetified-activity-1.0.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.activity:activity:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\2bd6b404abc619b7113462ddb7e38d41\jetified-activity-1.0.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.core:core:1.5.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\cc5e9dcdc56dc39042f72c501235e83f\core-1.5.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.core:core:1.5.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\cc5e9dcdc56dc39042f72c501235e83f\core-1.5.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9c1a19876166723a3f4a522f5e580c9e\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9c1a19876166723a3f4a522f5e580c9e\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9f5395c9e2c4a1a11a43e64f5d81258c\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\9f5395c9e2c4a1a11a43e64f5d81258c\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\815bb9272ee789daabc21bc15b42e2c3\documentfile-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\815bb9272ee789daabc21bc15b42e2c3\documentfile-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.print:print:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\f8503f66578d12caa389b09e1e5eca48\print-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.print:print:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\f8503f66578d12caa389b09e1e5eca48\print-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\e3a7d3b723deff8b2b903c0665652c62\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\e3a7d3b723deff8b2b903c0665652c62\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\c9ce6976a0ee114a7df6a78a9d188526\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\c9ce6976a0ee114a7df6a78a9d188526\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\750b7b3e6ba5087b346f6e90470bbb4c\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\750b7b3e6ba5087b346f6e90470bbb4c\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\8649d60e3e3b1c6cd478587450b96639\lifecycle-runtime-2.1.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\8649d60e3e3b1c6cd478587450b96639\lifecycle-runtime-2.1.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\793aeea327d8b0368ff5df157d748988\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\793aeea327d8b0368ff5df157d748988\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\5f3bd6e72d1ff1a4481f72926be3faad\jetified-savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\5f3bd6e72d1ff1a4481f72926be3faad\jetified-savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\a81ff3a6f4fe4cdba627ce49c2369465\interpolator-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\a81ff3a6f4fe4cdba627ce49c2369465\interpolator-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\8b1826e082b884f9fc593d27a9580a45\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\8b1826e082b884f9fc593d27a9580a45\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:20:5-22:41
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:databinding-adapters:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\64c8fbb2cc72d6bd9776b990ef524b8e\transformed\databinding-adapters-4.2.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.databinding:databinding-adapters:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\64c8fbb2cc72d6bd9776b990ef524b8e\transformed\databinding-adapters-4.2.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.databinding:databinding-runtime:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c74c7921343c4742ee68ede35946ea36\transformed\databinding-runtime-4.2.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.databinding:databinding-runtime:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c74c7921343c4742ee68ede35946ea36\transformed\databinding-runtime-4.2.2\AndroidManifest.xml:20:5-44
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:6:5-8:41
+MERGED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:6:5-8:41
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\48e214386ccbefed957e04de10233296\transformed\material-1.4.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\48e214386ccbefed957e04de10233296\transformed\material-1.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\7712e85ebffa17f95c1c4dabba808c2c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\7712e85ebffa17f95c1c4dabba808c2c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e79177e39f3243be05a0493f7d859c4b\transformed\appcompat-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e79177e39f3243be05a0493f7d859c4b\transformed\appcompat-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a124a8874cd1de40211cd4983ed8c5bd\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a124a8874cd1de40211cd4983ed8c5bd\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\ef12705820c5e8be75fe37b57c6d5852\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\ef12705820c5e8be75fe37b57c6d5852\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dc1b15a20b38aa856d99b28d5ebfa447\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dc1b15a20b38aa856d99b28d5ebfa447\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.databinding:viewbinding:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dc959d34394af7707c2b31b2929dc7ba\transformed\jetified-viewbinding-4.2.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.databinding:viewbinding:4.2.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dc959d34394af7707c2b31b2929dc7ba\transformed\jetified-viewbinding-4.2.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e829643972e4d2f96a69b2729529dced\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e829643972e4d2f96a69b2729529dced\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dee3e3e340cf48854e8defab8c821be5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\dee3e3e340cf48854e8defab8c821be5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\ee87aff67cca00b0e1c395cf0d7f57bd\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\ee87aff67cca00b0e1c395cf0d7f57bd\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e9c78fbf0c34e4cb477efeacdf334a9d\transformed\jetified-appcompat-resources-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\e9c78fbf0c34e4cb477efeacdf334a9d\transformed\jetified-appcompat-resources-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\edc12ff48a3e0634d007fbf351044311\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\edc12ff48a3e0634d007fbf351044311\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\704300f061a5b8a78d8d1f5f7d043eca\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\704300f061a5b8a78d8d1f5f7d043eca\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3285fdb56edb7607c8a58f65d5df063b\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3285fdb56edb7607c8a58f65d5df063b\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-ktx:1.3.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c2044e90089df42435dc28704faa8a79\transformed\jetified-core-ktx-1.3.2\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.core:core-ktx:1.3.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c2044e90089df42435dc28704faa8a79\transformed\jetified-core-ktx-1.3.2\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\158fb58f0b5fb6c52f089a0b60251874\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\158fb58f0b5fb6c52f089a0b60251874\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\7e1b2556a7ae53e884975e6afd0fa144\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\7e1b2556a7ae53e884975e6afd0fa144\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\5fff693aac4185d47c3dd6e71eaed1bc\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\5fff693aac4185d47c3dd6e71eaed1bc\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\0341ad2529824c3d19af5df2c632351f\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\0341ad2529824c3d19af5df2c632351f\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a6eeef0ef35339ce5e9a3a08918a9973\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a6eeef0ef35339ce5e9a3a08918a9973\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a7dba0face281a7885a8e5b1b2ed2f3f\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a7dba0face281a7885a8e5b1b2ed2f3f\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3e8b15af8b41305f65392966b0441a78\transformed\jetified-activity-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3e8b15af8b41305f65392966b0441a78\transformed\jetified-activity-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.5.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\00023e0b1cf8efd79c5635a4f0a61ac7\transformed\core-1.5.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.5.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\00023e0b1cf8efd79c5635a4f0a61ac7\transformed\core-1.5.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\d2378495ee1d57586301966b3ea744cf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\d2378495ee1d57586301966b3ea744cf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\f30972413fb8a9c0c266fb2a3f2b7899\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\f30972413fb8a9c0c266fb2a3f2b7899\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\994b9a7a9d910ce166f3a31cd47313ea\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\994b9a7a9d910ce166f3a31cd47313ea\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\cdf86e6e091445897d03726fcb093279\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\cdf86e6e091445897d03726fcb093279\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c2cf625b760e597bc25fbf42bbd8f6c2\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\c2cf625b760e597bc25fbf42bbd8f6c2\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\570e0b78dbf8c54f4e5708ada042f650\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\570e0b78dbf8c54f4e5708ada042f650\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\74854dea560f317357c2d7ec61e8a2ad\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\74854dea560f317357c2d7ec61e8a2ad\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\cf119995c584564909a2eedc01ca1e29\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\cf119995c584564909a2eedc01ca1e29\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\4eb3440316e9f2572b9c51d9090949b8\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\4eb3440316e9f2572b9c51d9090949b8\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\1b08f605ca8413399ccb36ae0d47c331\transformed\jetified-savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\1b08f605ca8413399ccb36ae0d47c331\transformed\jetified-savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a128fbcea95755240ac6a3f041cd75d5\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\a128fbcea95755240ac6a3f041cd75d5\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\5f7bef3805708393b709bdeacc1c9b6c\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\5f7bef3805708393b709bdeacc1c9b6c\transformed\jetified-annotation-experimental-1.0.0\AndroidManifest.xml:20:5-22:41
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
 	android:targetSdkVersion
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-		ADDED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
-		INJECTED from D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
 uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:16:5-81
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:16:5-81
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:16:22-78
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:16:22-78
 receiver#org.altbeacon.beacon.startup.StartupBroadcastReceiver
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:20:9-28:20
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:20:9-28:20
 	android:exported
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:22:13-37
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:22:13-37
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:21:13-81
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:21:13-81
 intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED+action:name:android.intent.action.BOOT_COMPLETED
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:23:13-27:29
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:23:13-27:29
 action#android.intent.action.BOOT_COMPLETED
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:24:17-79
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:24:17-79
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:24:25-76
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:24:25-76
 action#android.intent.action.ACTION_POWER_CONNECTED
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:25:17-87
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:25:17-87
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:25:25-84
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:25:25-84
 action#android.intent.action.ACTION_POWER_DISCONNECTED
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:26:17-90
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:26:17-90
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:26:25-87
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:26:25-87
 service#org.altbeacon.beacon.service.BeaconService
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:30:9-35:38
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:30:9-35:38
 	android:enabled
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:32:13-35
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:32:13-35
 	android:label
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:35:13-35
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:35:13-35
 	android:exported
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:33:13-37
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:33:13-37
 	android:isolatedProcess
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:34:13-44
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:34:13-44
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:31:13-70
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:31:13-70
 service#org.altbeacon.beacon.BeaconIntentProcessor
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:36:9-39:40
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:36:9-39:40
 	android:enabled
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:38:13-35
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:38:13-35
 	android:exported
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:39:13-37
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:39:13-37
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:37:13-70
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:37:13-70
 service#org.altbeacon.beacon.service.ScanJob
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:40:9-50:19
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:40:9-50:19
 	android:exported
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:42:13-37
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:42:13-37
 	android:permission
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:43:13-69
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:43:13-69
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:41:13-64
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:41:13-64
 meta-data#immediateScanJobId
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:44:13-46:45
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:44:13-46:45
 	android:value
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:46:17-42
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:46:17-42
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:45:17-50
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:45:17-50
 meta-data#periodicScanJobId
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:47:13-49:45
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:47:13-49:45
 	android:value
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:49:17-42
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:49:17-42
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:48:17-49
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:48:17-49
 service#org.altbeacon.bluetooth.BluetoothTestJob
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:51:9-58:19
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:51:9-58:19
 	android:exported
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:53:13-37
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:53:13-37
 	android:permission
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:54:13-69
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:54:13-69
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:52:13-68
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:52:13-68
 meta-data#jobId
-ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:55:13-57:46
+ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:55:13-57:46
 	android:value
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:57:17-43
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:57:17-43
 	android:name
-		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:56:17-37
+		ADDED from [org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:56:17-37

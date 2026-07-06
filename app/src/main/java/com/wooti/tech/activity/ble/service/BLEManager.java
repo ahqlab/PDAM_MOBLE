@@ -16,6 +16,8 @@ import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
 
+import com.wooti.tech.util.util.CountProcessor;
+
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -28,11 +30,12 @@ public class BLEManager {
     private BluetoothAdapter bluetoothAdapter;
     private Map<BluetoothDevice, BluetoothGatt> gattMap = new HashMap<>();
     private Map<BluetoothDevice, String> gattMngMap = new HashMap<>();
+
+    private CountProcessor countProcessor;
+
     private Context context;
 
     private final static String TAG = "BLEMANAGER";
-
-
 
     public int mConnectionState = STATE_DISCONNECTED;
     public static final int STATE_DISCONNECTED = 0;
@@ -54,8 +57,9 @@ public class BLEManager {
     public final static String EXTRA_DATA =
             "com.example.bluetooth.le.EXTRA_DATA";
 
-    public BLEManager(Context context) {
+    public BLEManager(Context context, CountProcessor processor) {
         this.context = context;
+        this.countProcessor = processor;
         bluetoothManager = (BluetoothManager) context.getSystemService(Context.BLUETOOTH_SERVICE);
         bluetoothAdapter = bluetoothManager.getAdapter();
     }
@@ -85,11 +89,15 @@ public class BLEManager {
                     intentAction = ACTION_GATT_DISCONNECTED;
                     mConnectionState = STATE_DISCONNECTED;
 
+                    gatt.close();
+                    gattMap.remove(gatt.getDevice());
+                    gattMngMap.remove(gatt.getDevice());
+
                     //gattMap.remove(device);
-                    disconnectBLE(device);
+                    //disconnectBLE(device);
 
                     broadcastUpdate(intentAction);
-                    Log.e(TAG, "Disconnected from GATT server. " + device.getName());
+                    //Log.e(TAG, "Disconnected from GATT server. " + device.getName());
 
                 }
             }
@@ -107,7 +115,8 @@ public class BLEManager {
 
                             Log.e("HJLEE TEST", ">> : " + characteristic.getUuid().toString());
 
-                            if(characteristic.getUuid().toString().equals("0000fff1-0000-1000-8000-00805f9b34fb")){
+                            if (SampleGattAttributes.WOORI_NOTI_UUID.matches(characteristic.getUuid().toString()) || SampleGattAttributes.WOORI_NOTI_UUID == characteristic.getUuid().toString() || characteristic.getUuid().toString().equals("0000fff1-0000-1000-8000-00805f9b34fb")) {
+                            //if(characteristic.getUuid().toString().equals("0000fff1-0000-1000-8000-00805f9b34fb")){
 
                                 Log.e("HJLEE TEST", ">><< : " + characteristic.getUuid().toString());
 
@@ -134,8 +143,9 @@ public class BLEManager {
                     if( gatt.getDevice().getName().equals("ED-SIMDO")){
                         Log.e("HJLEE BLEMANAGER", "onCharacteristicRead gatt changed: " + gatt.getDevice().getName());
                         broadcastUpdate(ACTION_SIMDO_DATA_AVAILABLE, characteristic);
+                        broadcastUpdate(ACTION_DROP_DATA_AVAILABLE, characteristic);
                     }else if(gatt.getDevice().getName().contains("ED-BT")){
-                        Log.e("HJLEE BLEMANAGER", "onCharacteristicRead gatt changed: " + gatt.getDevice().getName());
+                        Log.e("HJLEE BLEMANAGER", "onCharacteristicRead gatt changed 1: " + gatt.getDevice().getName());
                         broadcastUpdate(ACTION_DATA_AVAILABLE, characteristic);
                     }else if(gatt.getDevice().getName().contains("ED-DROP")){
                         Log.e("HJLEE BLEMANAGER", "onCharacteristicRead gatt changed: " + gatt.getDevice().getName());
@@ -150,12 +160,13 @@ public class BLEManager {
                 if( gatt.getDevice().getName().equals("ED-SIMDO")){
                     Log.e("HJLEE BLEMANAGER", "onCharacteristicChanged gatt changed 1: " + gatt.getDevice().getName());
                     broadcastUpdate(ACTION_SIMDO_DATA_AVAILABLE, characteristic);
+                    broadcastUpdate(ACTION_DROP_DATA_AVAILABLE, characteristic);
                 }else if(gatt.getDevice().getName().contains("ED-BT")){
                     Log.e("HJLEE BLEMANAGER", "onCharacteristicChanged gatt changed 2: " + gatt.getDevice().getName());
                     broadcastUpdate(ACTION_DATA_AVAILABLE, characteristic);
                 }else if(gatt.getDevice().getName().contains("ED-DROP")){
                     Log.e("HJLEE BLEMANAGER", "onCharacteristicChanged gatt changed 3: " + gatt.getDevice().getName());
-                    broadcastUpdate(ACTION_DROP_DATA_AVAILABLE, characteristic);
+
                 }
                 //
                 //super.onCharacteristicChanged(gatt, characteristic);
@@ -174,9 +185,9 @@ public class BLEManager {
         }
 
         gatt.setCharacteristicNotification(characteristic, enabled);
-        Log.e("HJLEE", "characteristic : " + characteristic.getUuid());
+        //Log.e("HJLEE", "characteristic : " + characteristic.getUuid());
         // This is specific to Heart Rate Measurement.
-        if (SampleGattAttributes.WOORI_NOTI_UUID.matches(characteristic.getUuid().toString()) || SampleGattAttributes.WOORI_NOTI_UUID == characteristic.getUuid().toString()) {
+        if (SampleGattAttributes.WOORI_NOTI_UUID.matches(characteristic.getUuid().toString()) || SampleGattAttributes.WOORI_NOTI_UUID == characteristic.getUuid().toString() || "0000fff0-0000-1000-8000-00805f9b34fb".matches(characteristic.getUuid().toString())) {
             for (BluetoothGattDescriptor descriptor: characteristic.getDescriptors()){
                 //Log.e("HJLEE", "BluetoothGattDescriptor: "+descriptor.getUuid().toString());
                 if(descriptor != null){
@@ -234,8 +245,8 @@ public class BLEManager {
         gattMngMap.remove(device);
         if(gatt == null){
 
-            Log.e(TAG, "Disconnected from GATT server. " + device.getName());
-            Log.e("BLETEST", "disconnect target : " + device.getName());
+            //Log.e(TAG, "Disconnected from GATT server. " + device.getName());
+            //Log.e("BLETEST", "disconnect target : " + device.getName());
         }else{
             //gattMap.remove(device); // gattMap에서 제거
             gatt.disconnect();
@@ -249,7 +260,7 @@ public class BLEManager {
         for (Map.Entry<BluetoothDevice, BluetoothGatt> entry : gattMap.entrySet()) {
             BluetoothDevice device = entry.getKey();
             //gattMap.remove(device);
-            Log.e("BLETEST", "disconnect target : " + device.getName());
+            //Log.e("BLETEST", "disconnect target : " + device.getName());
             BluetoothGatt gatt = entry.getValue();
 
             BluetoothGatt finalGatt = gatt;
@@ -284,22 +295,26 @@ public class BLEManager {
     public void broadcastUpdate(final String action, final BluetoothGattCharacteristic characteristic) {
         final Intent intent = new Intent(action);
 
-        Log.e("HJLEE", characteristic.getUuid().toString());
+        //Log.e("HJLEE", characteristic.getUuid().toString());
         if (SampleGattAttributes.WOORI_NOTI_UUID.equals(characteristic.getUuid())) {
-            Log.e("HJLEE", "rrrr3333 ");
+            //Log.e("HJLEE", "rrrr3333 ");
             final byte[] data = characteristic.getValue();
             if (data != null && data.length > 0) {
                 final StringBuilder stringBuilder = new StringBuilder(data.length);
                 for(byte byteChar : data)
                     stringBuilder.append(String.format("%02X ", byteChar));
 
-                Log.e("HJLEE", new String(data) + "\n" + stringBuilder.toString());
+                //Log.e("HJLEE", new String(data) + "\n" + stringBuilder.toString());
                 //intent.putExtra(EXTRA_DATA, new String(data) + "\n" + stringBuilder.toString());
+
+                String receiveData =  new String(data) + "\n" + stringBuilder.toString();
+                //Log.e("HJLEE RECEIVE 1 DATA", receiveData);
+
                 intent.putExtra(EXTRA_DATA, new String(data));
             }
 
         } else {
-            Log.e("HJLEE", "rrrr");
+            //Log.e("HJLEE", "rrrr");
             // For all other profiles, writes the data formatted in HEX.
             final byte[] data = characteristic.getValue();
             if (data != null && data.length > 0) {
@@ -307,7 +322,9 @@ public class BLEManager {
                 for(byte byteChar : data)
                     stringBuilder.append(String.format("%02X ", byteChar));
 
-                Log.e("HJLEE", new String(data) + "\n" + stringBuilder.toString());
+                String receiveData =  new String(data) + "\n" + stringBuilder.toString();
+                //Log.e("HJLEE RECEIVE 2 DATA", receiveData);
+
                 //intent.putExtra(EXTRA_DATA, new String(data) + "\n" + stringBuilder.toString());
                 intent.putExtra(EXTRA_DATA, new String(data));
             }

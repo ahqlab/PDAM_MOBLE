@@ -4,14 +4,14 @@
     "type": "PACKAGED_MANIFESTS",
     "kind": "Directory"
   },
-  "applicationId": "com.wooti.tech.sd",
+  "applicationId": "com.woori.tech",
   "variantName": "debug",
   "elements": [
     {
       "type": "SINGLE",
       "filters": [],
-      "versionCode": 13,
-      "versionName": "8.51",
+      "versionCode": 14,
+      "versionName": "10.0",
       "outputFile": "AndroidManifest.xml"
     }
   ]

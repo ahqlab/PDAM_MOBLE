@@ -38,13 +38,7 @@ public abstract class ActivityControllBinding extends ViewDataBinding {
   public final TextView balance;
 
   @NonNull
-  public final EditText balanceStandard;
-
-  @NonNull
   public final EditText bigo;
-
-  @NonNull
-  public final EditText bottomBarcodeM;
 
   @NonNull
   public final Button btnMeasure;
@@ -59,19 +53,13 @@ public abstract class ActivityControllBinding extends ViewDataBinding {
   public final ImageView connectBluetooth;
 
   @NonNull
-  public final TextView connectDeviceLength;
-
-  @NonNull
-  public final ImageView connectDropBluetooth;
-
-  @NonNull
   public final ImageView connectInternet;
 
   @NonNull
   public final TextView connectLength;
 
   @NonNull
-  public final ImageView connectSimdoBluetooth;
+  public final EditText crossSection;
 
   @NonNull
   public final EditText currentDatetime;
@@ -80,16 +68,7 @@ public abstract class ActivityControllBinding extends ViewDataBinding {
   public final EditText drillingDepth;
 
   @NonNull
-  public final EditText drillingDepthCnt;
-
-  @NonNull
   public final EditText fallMeter;
-
-  @NonNull
-  public final EditText fallStandardcm;
-
-  @NonNull
-  public final EditText fallTic;
 
   @NonNull
   public final EditText fileType;
@@ -125,6 +104,9 @@ public abstract class ActivityControllBinding extends ViewDataBinding {
   public final TextView missDataCount;
 
   @NonNull
+  public final EditText modulusElasticity;
+
+  @NonNull
   public final ListView penetrationListview;
 
   @NonNull
@@ -137,16 +119,10 @@ public abstract class ActivityControllBinding extends ViewDataBinding {
   public final EditText pileStandard;
 
   @NonNull
-  public final EditText screw;
-
-  @NonNull
   public final Spinner sndCountTvSp;
 
   @NonNull
   public final LinearLayout sss;
-
-  @NonNull
-  public final EditText tacoStandard;
 
   @NonNull
   public final ListView tonListview;
@@ -165,43 +141,33 @@ public abstract class ActivityControllBinding extends ViewDataBinding {
 
   protected ActivityControllBinding(Object _bindingComponent, View _root, int _localFieldCount,
       Spinner autoSpinner, Spinner autoSpinnerSec, Button autoStartMeasureBtn,
-      EditText avgPenetrationValue, TextView balance, EditText balanceStandard, EditText bigo,
-      EditText bottomBarcodeM, Button btnMeasure, Button btnSend, Button clearBtn,
-      ImageView connectBluetooth, TextView connectDeviceLength, ImageView connectDropBluetooth,
-      ImageView connectInternet, TextView connectLength, ImageView connectSimdoBluetooth,
-      EditText currentDatetime, EditText drillingDepth, EditText drillingDepthCnt,
-      EditText fallMeter, EditText fallStandardcm, EditText fallTic, EditText fileType,
-      EditText hammaEfficiency, EditText hammaT, EditText intrusionDepth, EditText location,
-      LinearLayout manageFlagLayout, ImageView managedFlag, TextView managedFlagText,
-      EditText managedStandart, EditText method, TextView missDataCount,
-      ListView penetrationListview, ListView pieceListview, EditText pileNo, EditText pileStandard,
-      EditText screw, Spinner sndCountTvSp, LinearLayout sss, EditText tacoStandard,
-      ListView tonListview, TextView totalConnectWidth, EditText totalPenetrationValue,
-      EditText ultimateBearingCapacity) {
+      EditText avgPenetrationValue, TextView balance, EditText bigo, Button btnMeasure,
+      Button btnSend, Button clearBtn, ImageView connectBluetooth, ImageView connectInternet,
+      TextView connectLength, EditText crossSection, EditText currentDatetime,
+      EditText drillingDepth, EditText fallMeter, EditText fileType, EditText hammaEfficiency,
+      EditText hammaT, EditText intrusionDepth, EditText location, LinearLayout manageFlagLayout,
+      ImageView managedFlag, TextView managedFlagText, EditText managedStandart, EditText method,
+      TextView missDataCount, EditText modulusElasticity, ListView penetrationListview,
+      ListView pieceListview, EditText pileNo, EditText pileStandard, Spinner sndCountTvSp,
+      LinearLayout sss, ListView tonListview, TextView totalConnectWidth,
+      EditText totalPenetrationValue, EditText ultimateBearingCapacity) {
     super(_bindingComponent, _root, _localFieldCount);
     this.autoSpinner = autoSpinner;
     this.autoSpinnerSec = autoSpinnerSec;
     this.autoStartMeasureBtn = autoStartMeasureBtn;
     this.avgPenetrationValue = avgPenetrationValue;
     this.balance = balance;
-    this.balanceStandard = balanceStandard;
     this.bigo = bigo;
-    this.bottomBarcodeM = bottomBarcodeM;
     this.btnMeasure = btnMeasure;
     this.btnSend = btnSend;
     this.clearBtn = clearBtn;
     this.connectBluetooth = connectBluetooth;
-    this.connectDeviceLength = connectDeviceLength;
-    this.connectDropBluetooth = connectDropBluetooth;
     this.connectInternet = connectInternet;
     this.connectLength = connectLength;
-    this.connectSimdoBluetooth = connectSimdoBluetooth;
+    this.crossSection = crossSection;
     this.currentDatetime = currentDatetime;
     this.drillingDepth = drillingDepth;
-    this.drillingDepthCnt = drillingDepthCnt;
     this.fallMeter = fallMeter;
-    this.fallStandardcm = fallStandardcm;
-    this.fallTic = fallTic;
     this.fileType = fileType;
     this.hammaEfficiency = hammaEfficiency;
     this.hammaT = hammaT;
@@ -213,14 +179,13 @@ public abstract class ActivityControllBinding extends ViewDataBinding {
     this.managedStandart = managedStandart;
     this.method = method;
     this.missDataCount = missDataCount;
+    this.modulusElasticity = modulusElasticity;
     this.penetrationListview = penetrationListview;
     this.pieceListview = pieceListview;
     this.pileNo = pileNo;
     this.pileStandard = pileStandard;
-    this.screw = screw;
     this.sndCountTvSp = sndCountTvSp;
     this.sss = sss;
-    this.tacoStandard = tacoStandard;
     this.tonListview = tonListview;
     this.totalConnectWidth = totalConnectWidth;
     this.totalPenetrationValue = totalPenetrationValue;

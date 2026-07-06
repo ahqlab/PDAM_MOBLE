@@ -25,7 +25,7 @@ public class DBHandlerOfDevice {
     }
 
     public boolean insertDevice(Device device) {
-        Log.e("device", "device : " + device.toString());
+        //Log.e("device", "device : " + device.toString());
         ContentValues values = new ContentValues();
         values.put("id", device.getId());
         values.put("lavelNo", device.getLavelNo());

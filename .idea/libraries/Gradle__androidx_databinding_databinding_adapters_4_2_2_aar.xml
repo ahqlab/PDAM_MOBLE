@@ -1,13 +1,13 @@
 <component name="libraryTable">
-  <library name="Gradle: androidx.databinding:databinding-adapters:4.2.2@aar">
+  <library name="Gradle: androidx.databinding:databinding-adapters:4.2.2@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d5c0968b4e8f9053bf48ac6650830bca/databinding-adapters-4.2.2/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d5c0968b4e8f9053bf48ac6650830bca/databinding-adapters-4.2.2/res" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d5c0968b4e8f9053bf48ac6650830bca/databinding-adapters-4.2.2/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../pdam_sdb/gradle/caches/transforms-3/64c8fbb2cc72d6bd9776b990ef524b8e/transformed/databinding-adapters-4.2.2/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../pdam_sdb/gradle/caches/transforms-3/64c8fbb2cc72d6bd9776b990ef524b8e/transformed/databinding-adapters-4.2.2/res" />
+      <root url="file://$PROJECT_DIR$/../pdam_sdb/gradle/caches/transforms-3/64c8fbb2cc72d6bd9776b990ef524b8e/transformed/databinding-adapters-4.2.2/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
-      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.databinding/databinding-adapters/4.2.2/2b9d7cac437d2046ecc61befd75392fcd571b716/databinding-adapters-4.2.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../pdam_sdb/gradle/caches/modules-2/files-2.1/androidx.databinding/databinding-adapters/4.2.2/2b9d7cac437d2046ecc61befd75392fcd571b716/databinding-adapters-4.2.2-sources.jar!/" />
     </SOURCES>
   </library>
 </component>

@@ -4,7 +4,7 @@
     "type": "COMPATIBLE_SCREEN_MANIFEST",
     "kind": "Directory"
   },
-  "applicationId": "com.wooti.tech.sd",
+  "applicationId": "com.woori.tech",
   "variantName": "debug",
   "elements": []
 }

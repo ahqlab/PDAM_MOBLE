@@ -36,7 +36,7 @@ public class NetRetrofit {
             //.baseUrl("http://211.169.248.220/")
             .baseUrl("https://www.we8104.com/")
             //.baseUrl("http://www.wcc8104.com/")
-            //.baseUrl("http://172.30.1.92:8080/web-template-mybatis/")
+            //.baseUrl("http://222.114.173.105:9312/web-template-mybatis/")
             .client(okHttpClient)
             .addConverterFactory(GsonConverterFactory.create()) // 파싱등록
             .build();

@@ -70,14 +70,6 @@
                     android:background="@drawable/ic_red_network"
                     />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="match_parent"
-                    android:gravity="center_vertical|center_horizontal"
-                    android:textStyle="bold"
-                    android:textSize="12dp"
-                    android:text="PDAM"/>
-
                 <ImageView
                     android:id="@+id/connectBluetooth"
                     android:layout_width="30dp"
@@ -86,7 +78,7 @@
                     android:background="@drawable/ic_red_bluetooth"
                     android:onClick="@{activity::onClickConnectBluetooth}"/>
 
-                <TextView
+                <!--<TextView
                     android:layout_width="wrap_content"
                     android:layout_height="match_parent"
                     android:gravity="center_vertical|center_horizontal"
@@ -126,7 +118,7 @@
                     android:layout_height="match_parent"
                     android:layout_marginLeft="10dp"
                     android:gravity="center_vertical|center_horizontal"
-                    android:text="0"/>
+                    android:text="0"/>-->
 
                 <LinearLayout
                     android:id="@+id/manageFlagLayout"
@@ -262,11 +254,12 @@
 
                                         <EditText
                                             android:id="@+id/currentDatetime"
-                                            android:layout_width="120dp"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:enabled="false"
+                                            android:maxLines="1"
                                             android:paddingLeft="8dp" />
 
                                     </LinearLayout>
@@ -290,12 +283,13 @@
 
                                         <EditText
                                             android:id="@+id/fileType"
-                                            android:layout_width="120dp"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:imeOptions="actionNext"
                                             android:inputType="text"
+                                            android:maxLines="1"
                                             android:paddingLeft="8dp" />
 
                                     </LinearLayout>
@@ -318,13 +312,14 @@
 
                                         <EditText
                                             android:id="@+id/method"
-                                            android:layout_width="115dp"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:imeOptions="actionNext"
                                             android:inputType="text"
                                             android:maxLength="12"
+                                            android:maxLines="1"
                                             android:paddingLeft="8dp" />
 
                                     </LinearLayout>
@@ -345,21 +340,22 @@
                                             android:letterSpacing="-0.01"
                                             android:text="파일규격"
                                             android:textColor="#ffffff"
-                                            android:textSize="16sp"
-
-                                            />
+                                            android:textSize="16sp"/>
 
                                         <EditText
                                             android:id="@+id/pileStandard"
-                                            android:layout_width="wrap_content"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:digits="0123456789-."
                                             android:imeOptions="actionNext"
                                             android:maxLength="12"
                                             android:inputType="numberDecimal|numberSigned"
+                                            android:maxLines="1"
+                                            android:ellipsize="end"
                                             android:paddingLeft="8dp" />
+
                                     </LinearLayout>
 
                                     <LinearLayout
@@ -380,13 +376,15 @@
 
                                         <EditText
                                             android:id="@+id/location"
-                                            android:layout_width="wrap_content"
+                                            android:layout_width="135dp"
+                                            android:maxWidth="135dp"
+                                            android:maxLength="12"
+                                            android:maxLines="1"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
                                             android:background="@drawable/common_edit_text"
                                             android:imeOptions="actionNext"
                                             android:inputType="text"
-                                            android:maxLength="12"
+
                                             android:paddingLeft="8dp" />
 
                                     </LinearLayout>
@@ -410,14 +408,15 @@
 
                                         <EditText
                                             android:id="@+id/hammaT"
-                                            android:layout_width="wrap_content"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:drawableRight="@drawable/right_ton"
                                             android:inputType="numberDecimal|numberSigned"
                                             android:paddingLeft="8dp"
                                             android:maxLength="5"
+                                            android:maxLines="1"
                                             android:paddingRight="8dp" />
                                     </LinearLayout>
 
@@ -441,9 +440,9 @@
 
                                             <EditText
                                                 android:id="@+id/fallMeter"
-                                                android:layout_width="136dp"
+                                                android:layout_width="135dp"
                                                 android:layout_height="35dp"
-                                                android:layout_weight="1"
+                                                android:maxWidth="135dp"
                                                 android:background="@drawable/common_edit_text"
                                                 android:drawableRight="@drawable/right_meter"
                                                 android:inputType="numberDecimal|numberSigned"
@@ -467,72 +466,20 @@
                                             android:layout_gravity="center_vertical"
                                             android:digits="0123456789-."
                                             android:letterSpacing="-0.01"
-                                            android:text="낙하CNT"
-                                            android:textColor="#ffffff"
-                                            android:textSize="16sp" />
-
-                                        <LinearLayout
-                                            android:layout_width="wrap_content"
-                                            android:layout_height="wrap_content"
-                                            android:orientation="horizontal">
-
-                                            <EditText
-                                                android:id="@+id/fallTic"
-                                                android:layout_width="68dp"
-                                                android:layout_height="35dp"
-                                                android:layout_weight="1"
-                                                android:background="@drawable/common_edit_text"
-                                                android:inputType="numberDecimal|numberSigned"
-                                                android:focusable="false"
-                                                android:maxLength="5"
-                                                android:paddingLeft="8dp"
-                                                android:paddingRight="8dp" />
-
-                                            <EditText
-                                                android:id="@+id/fallStandardcm"
-                                                android:layout_width="68dp"
-                                                android:layout_height="35dp"
-                                                android:layout_marginLeft="5dp"
-                                                android:layout_weight="1"
-                                                android:focusable="false"
-                                                android:background="@drawable/common_edit_text"
-                                                android:inputType="numberDecimal|numberSigned"
-                                                android:drawableRight="@drawable/ic_right_cm"
-                                                android:maxLength="5"
-                                                android:paddingLeft="8dp"
-                                                android:paddingRight="8dp" />
-
-                                        </LinearLayout>
-
-
-                                    </LinearLayout>
-
-                                    <LinearLayout
-                                        android:layout_width="match_parent"
-                                        android:layout_height="wrap_content"
-                                        android:layout_marginTop="@dimen/controll_activity_left_edit_text_margin_top"
-                                        android:layout_marginBottom="@dimen/controll_activity_left_edit_text_margin_bottom"
-                                        android:orientation="horizontal">
-
-                                        <TextView
-                                            android:layout_width="@dimen/controll_activity_left_edit_text_not_list"
-                                            android:layout_height="wrap_content"
-                                            android:layout_gravity="center_vertical"
-                                            android:digits="0123456789-."
-                                            android:letterSpacing="-0.01"
                                             android:text="관리기준"
                                             android:textColor="#ffffff"
                                             android:textSize="16sp" />
 
                                         <EditText
                                             android:id="@+id/managedStandart"
-                                            android:layout_width="wrap_content"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:drawableRight="@drawable/right_mmeter"
                                             android:inputType="numberDecimal|numberSigned"
                                             android:maxLength="5"
+                                            android:maxLines="1"
                                             android:paddingLeft="8dp"
                                             android:paddingRight="8dp" />
                                     </LinearLayout>
@@ -568,82 +515,24 @@
 
                                         <EditText
                                             android:id="@+id/hammaEfficiency"
-                                            android:layout_width="wrap_content"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:digits="0123456789-."
                                             android:inputType="numberDecimal|numberSigned"
                                             android:maxLength="5"
+                                            android:maxLines="1"
                                             android:drawableRight="@drawable/right_per"
                                             android:paddingRight="8dp"
                                             android:paddingLeft="8dp" />
                                     </LinearLayout>
 
 
-                                    <LinearLayout
-                                        android:layout_width="match_parent"
-                                        android:layout_height="wrap_content"
-                                        android:layout_marginTop="@dimen/controll_activity_left_edit_text_margin_top"
-                                        android:layout_marginBottom="@dimen/controll_activity_left_edit_text_margin_bottom"
-                                        android:orientation="horizontal">
 
-                                        <TextView
-                                            android:layout_width="@dimen/controll_activity_left_edit_text_not_list"
-                                            android:layout_height="wrap_content"
-                                            android:layout_gravity="center_vertical"
-                                            android:letterSpacing="-0.01"
-                                            android:text="스크류길이"
-                                            android:textColor="#ffffff"
-                                            android:textSize="16sp" />
-
-                                        <EditText
-                                            android:id="@+id/screw"
-                                            android:layout_width="wrap_content"
-                                            android:layout_height="35dp"
-                                            android:layout_weight="1"
-                                            android:background="@drawable/common_edit_text"
-                                            android:digits="0123456789-."
-                                            android:inputType="numberDecimal|numberSigned"
-                                            android:drawableRight="@drawable/right_meter"
-                                            android:maxLength="5"
-                                            android:paddingRight="8dp"
-                                            android:paddingLeft="8dp" />
-                                    </LinearLayout>
 
 
                                     <LinearLayout
-                                        android:layout_width="match_parent"
-                                        android:layout_height="wrap_content"
-                                        android:layout_marginTop="@dimen/controll_activity_left_edit_text_margin_top"
-                                        android:layout_marginBottom="@dimen/controll_activity_left_edit_text_margin_bottom"
-                                        android:orientation="horizontal">
-
-                                        <TextView
-                                            android:layout_width="@dimen/controll_activity_left_edit_text_not_list"
-                                            android:layout_height="wrap_content"
-                                            android:layout_gravity="center_vertical"
-                                            android:letterSpacing="-0.01"
-                                            android:text="타코기준"
-                                            android:textColor="#ffffff"
-                                            android:textSize="16sp" />
-
-                                        <EditText
-                                            android:id="@+id/tacoStandard"
-                                            android:layout_width="wrap_content"
-                                            android:layout_height="35dp"
-                                            android:layout_weight="1"
-                                            android:background="@drawable/common_edit_text"
-                                            android:digits="0123456789-."
-                                            android:inputType="numberDecimal|numberSigned"
-                                            android:drawableRight="@drawable/ic_right_cm"
-                                            android:maxLength="5"
-                                            android:paddingRight="8dp"
-                                            android:paddingLeft="8dp" />
-                                    </LinearLayout>
-
-
-                                    <!--<LinearLayout
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
                                         android:layout_marginTop="@dimen/controll_activity_left_edit_text_margin_top"
@@ -662,14 +551,15 @@
 
                                         <EditText
                                             android:id="@+id/modulusElasticity"
-                                            android:layout_width="wrap_content"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:digits="0123456789-."
                                             android:drawableRight="@drawable/right_t_and_cm"
                                             android:inputType="numberDecimal|numberSigned"
                                             android:maxLength="5"
+                                            android:maxLines="1"
                                             android:paddingLeft="8dp"
                                             android:paddingRight="8dp" />
                                     </LinearLayout>
@@ -696,21 +586,22 @@
 
                                         <EditText
                                             android:id="@+id/crossSection"
-                                            android:layout_width="wrap_content"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:drawableRight="@drawable/ic_cmtow_black_big"
                                             android:digits="0123456789-."
                                             android:imeOptions="actionNext"
                                             android:maxLength="8"
+                                            android:maxLines="1"
                                             android:inputType="numberDecimal|numberSigned"
                                             android:paddingRight="8dp"
                                             android:paddingLeft="8dp"
                                             />
 
 
-                                    </LinearLayout>-->
+                                    </LinearLayout>
 
                                     <LinearLayout
                                         android:layout_width="match_parent"
@@ -763,28 +654,29 @@
 
                                         <EditText
                                             android:id="@+id/bigo"
-                                            android:layout_width="wrap_content"
+                                            android:layout_width="135dp"
                                             android:layout_height="35dp"
-                                            android:layout_weight="1"
+                                            android:maxWidth="135dp"
                                             android:background="@drawable/common_edit_text"
                                             android:imeOptions="actionNext"
                                             android:inputType="numberDecimal|numberSigned"
                                             android:maxLength="12"
+                                            android:maxLines="1"
                                             android:paddingLeft="8dp" />
 
 
                                     </LinearLayout>
 
-                                    <LinearLayout
+                                    <!-- <LinearLayout
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content">
 
                                         <Button
                                             android:layout_width="wrap_content"
                                             android:layout_height="wrap_content"
-                                            android:text="심도영점셋팅"
                                             android:layout_weight="1"
-                                            android:onClick="@{activity::onClickStartSimdo}"/>
+                                            android:onClick="@{activity::onClickStartSimdo}"
+                                            android:text="심도영점셋팅" />
 
                                         <Button
                                             android:layout_width="wrap_content"
@@ -793,15 +685,16 @@
                                             android:layout_weight="1"
                                             android:onClick="@{activity::onClickStartBalance}"/>
 
-                                        <!-- <Button
+                                        <!
+                                         <Button
                                             android:layout_width="30dp"
                                             android:layout_height="30dp"
                                             android:layout_gravity="center_vertical|center_horizontal"
                                             android:background="@drawable/ic_baseline_camera_alt_24"
                                             android:gravity="center_vertical|center_horizontal"
-                                            android:onClick="@{activity::onClickStartDrop}" /> -->
+                                            android:onClick="@{activity::onClickStartDrop}" /> >
 
-                                    </LinearLayout>
+                                    </LinearLayout>-->
                                 </LinearLayout>
                             </LinearLayout>
                         </LinearLayout>
@@ -852,10 +745,16 @@
 
                             </LinearLayout>
 
-                            <ListView
+                            <!--<ListView
                                 android:id="@+id/pieceListview"
                                 android:layout_width="match_parent"
                                 android:layout_height="230dp"
+                                android:layout_marginRight="8dp" />-->
+
+                            <ListView
+                                android:id="@+id/pieceListview"
+                                android:layout_width="match_parent"
+                                android:layout_height="320dp"
                                 android:layout_marginRight="8dp" />
 
                             <LinearLayout
@@ -991,61 +890,6 @@
 
                                     </LinearLayout>
 
-                                    <LinearLayout
-                                        android:layout_width="match_parent"
-                                        android:layout_height="wrap_content"
-                                        android:layout_marginTop="@dimen/controll_activity_left_edit_text_margin_top"
-                                        android:orientation="horizontal">
-
-                                        <TextView
-                                            android:layout_width="60dp"
-                                            android:layout_height="wrap_content"
-                                            android:layout_gravity="center_vertical"
-                                            android:letterSpacing="-0.01"
-                                            android:text="잔량기준"
-                                            android:textColor="#000000"
-                                            android:layout_marginRight="4dp"
-                                            android:textSize="16sp" />
-
-                                        <EditText
-                                            android:id="@+id/balanceStandard"
-                                            android:layout_width="wrap_content"
-                                            android:layout_height="35dp"
-                                            android:layout_weight="1"
-                                            android:background="@drawable/common_edit_text"
-                                            android:digits="0123456789-."
-                                            android:inputType="numberDecimal|numberSigned"
-                                            android:maxLength="9"
-                                            android:paddingLeft="8dp" />
-                                    </LinearLayout>
-
-                                    <LinearLayout
-                                        android:layout_width="match_parent"
-                                        android:layout_height="wrap_content"
-                                        android:layout_marginTop="@dimen/controll_activity_left_edit_text_margin_top"
-                                        android:orientation="horizontal">
-
-                                        <TextView
-                                            android:layout_width="60dp"
-                                            android:layout_height="wrap_content"
-                                            android:layout_gravity="center_vertical"
-                                            android:letterSpacing="-0.01"
-                                            android:text="하단GAP"
-                                            android:textColor="#000000"
-                                            android:layout_marginRight="4dp"
-                                            android:textSize="16sp" />
-
-                                        <EditText
-                                            android:id="@+id/bottomBarcodeM"
-                                            android:layout_width="wrap_content"
-                                            android:layout_height="35dp"
-                                            android:layout_weight="1"
-                                            android:background="@drawable/common_edit_text"
-                                            android:digits="0123456789-."
-                                            android:inputType="numberDecimal|numberSigned"
-                                            android:maxLength="9"
-                                            android:paddingLeft="8dp" />
-                                    </LinearLayout>
 
                                     <LinearLayout
                                         android:layout_width="match_parent"
@@ -1107,6 +951,7 @@
                                             android:maxLength="5"
                                             android:paddingLeft="8dp"
                                             android:paddingRight="8dp" />
+
                                     </LinearLayout>
 
 
@@ -1142,36 +987,6 @@
                                             android:paddingRight="8dp" />
                                     </LinearLayout>-->
 
-                                    <LinearLayout
-                                        android:layout_width="match_parent"
-                                        android:layout_height="wrap_content"
-                                        android:layout_marginTop="@dimen/controll_activity_left_edit_text_margin_top"
-                                        android:orientation="horizontal">
-
-                                        <TextView
-                                            android:layout_width="60dp"
-                                            android:layout_height="wrap_content"
-                                            android:layout_gravity="center_vertical"
-                                            android:letterSpacing="-0.01"
-                                            android:text="천공CNT"
-                                            android:layout_marginRight="4dp"
-                                            android:textColor="#000000"
-                                            android:textSize="16sp" />
-
-                                        <EditText
-                                            android:id="@+id/drillingDepthCnt"
-                                            android:layout_width="wrap_content"
-                                            android:layout_height="35dp"
-                                            android:layout_weight="1"
-                                            android:digits="0123456789-."
-                                            android:inputType="numberDecimal|numberSigned"
-                                            android:background="@drawable/common_edit_text"
-                                            android:focusable="false"
-                                            android:focusableInTouchMode="false"
-                                            android:maxLength="5"
-                                            android:paddingLeft="8dp"
-                                            android:paddingRight="8dp" />
-                                    </LinearLayout>
 
                                     <LinearLayout
                                         android:layout_width="match_parent"

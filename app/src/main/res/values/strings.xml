@@ -1,7 +1,7 @@
 <resources>
 
     <string name="app_name">Pile Driving Automatic Measurement System</string>
-    <string name="app_title">우리기술 PDAM (SIMDO and DROP)</string>
+    <string name="app_title">우리기술 PDAM</string>
     <string name="login">로그인</string>
     <string name="submit">전송</string>
 

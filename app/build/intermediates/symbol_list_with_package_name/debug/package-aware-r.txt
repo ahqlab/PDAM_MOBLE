@@ -1914,7 +1914,6 @@ id autoStartMeasureBtn
 id avgPenetrationValue
 id bVer
 id balance
-id balanceStandard
 id barrier
 id baseline
 id beginOnFirstDraw
@@ -1922,7 +1921,6 @@ id beginning
 id bigo
 id blocking
 id bottom
-id bottomBarcodeM
 id bounce
 id btnMeasure
 id btnSend
@@ -1956,11 +1954,8 @@ id cntThree
 id collapseActionView
 id confirm_button
 id connectBluetooth
-id connectDeviceLength
-id connectDropBluetooth
 id connectInternet
 id connectLength
-id connectSimdoBluetooth
 id connection_state
 id container
 id content
@@ -1969,6 +1964,7 @@ id contiguous
 id coordinator
 id cos
 id counterclockwise
+id crossSection
 id currentDatetime
 id custom
 id customPanel
@@ -2001,7 +1997,6 @@ id dragRight
 id dragStart
 id dragUp
 id drillingDepth
-id drillingDepthCnt
 id dropdown_menu
 id easeIn
 id easeInOut
@@ -2018,8 +2013,6 @@ id expand_activities_button
 id expanded_menu
 id fade
 id fallMeter
-id fallStandardcm
-id fallTic
 id fileType
 id fill
 id fill_horizontal
@@ -2106,6 +2099,7 @@ id method
 id middle
 id mini
 id missDataCount
+id modulusElasticity
 id month_grid
 id month_navigation_bar
 id month_navigation_fragment_toggle
@@ -2194,7 +2188,6 @@ id save_overlay_view
 id sawtooth
 id scale
 id screen
-id screw
 id scroll
 id scrollIndicatorDown
 id scrollIndicatorUp
@@ -2248,7 +2241,6 @@ id stretch
 id submenuarrow
 id submit_area
 id tabMode
-id tacoStandard
 id tag_accessibility_actions
 id tag_accessibility_clickable_spans
 id tag_accessibility_heading

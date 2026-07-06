@@ -35,11 +35,6 @@ public class DBHelper extends SQLiteOpenHelper {
                 "name TEXT NOT NULL, " +
                 "value TEXT NOT NULL);");
 
-        db.execSQL("CREATE TABLE TB_FALL_METER (" +
-                "reportIdx TEXT NOT NULL, " +
-                "name TEXT NOT NULL, " +
-                "value TEXT NOT NULL);");
-
         db.execSQL("CREATE TABLE TB_REPORT (" +
                 "reportIdx TEXT NOT NULL, " +
                 "deviceIdx INTEGER NOT NULL, " +
@@ -71,8 +66,6 @@ public class DBHelper extends SQLiteOpenHelper {
                 "id INTEGER PRIMARY KEY AUTOINCREMENT," +
                 "sndCount TEXT NOT NULL, " +
                 "currentDateTime TEXT NOT NULL);");
-
-
     }
 
 

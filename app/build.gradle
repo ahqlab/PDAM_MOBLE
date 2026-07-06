@@ -3,11 +3,11 @@ apply plugin: 'com.android.application'
 android {
     compileSdkVersion 28
     defaultConfig {
-        applicationId "com.wooti.tech.sd"
+        applicationId "com.woori.tech"
         minSdkVersion 21
         targetSdkVersion 28
-        versionCode 13
-        versionName "8.51"
+        versionCode 14
+        versionName "10.5"
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
     }
     lintOptions {

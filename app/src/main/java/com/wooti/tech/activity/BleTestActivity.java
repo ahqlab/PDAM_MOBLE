@@ -125,7 +125,7 @@ public class BleTestActivity extends AppCompatActivity {
             if (!gattConnections.containsKey(device)) {
                 if(device.getName() != null){
                     if( device.getName().equals("ED-SIMDO")){
-                        Log.e("HJLEE TEST", "device : " + device.getName());
+                        //Log.e("HJLEE TEST", "device : " + device.getName());
                         BluetoothGatt gatt = device.connectGatt(this, true, gattCallback);
                         gattConnections.put(device, gatt);
                     }

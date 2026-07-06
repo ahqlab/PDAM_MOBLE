@@ -27,7 +27,7 @@ public class DBHandlerOfReport {
     }
 
     public boolean insertReport(Report report, String reportIdx) {
-        Log.e("HJLEE", "insertDevice : " + report.toString());
+        //Log.e("HJLEE", "insertDevice : " + report.toString());
         ContentValues values = new ContentValues();
         values.put("reportIdx", reportIdx);
         values.put("deviceIdx", report.getDeviceIdx());

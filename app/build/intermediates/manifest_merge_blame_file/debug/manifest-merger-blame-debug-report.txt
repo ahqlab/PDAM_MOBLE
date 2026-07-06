@@ -1,199 +1,199 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-3    package="com.wooti.tech.sd"
-4    android:versionCode="13"
-5    android:versionName="8.51" >
+3    package="com.woori.tech"
+4    android:versionCode="14"
+5    android:versionName="10.0" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="21"
-8-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
+8-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
 9        android:targetSdkVersion="28" />
-9-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml
+9-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml
 10
 11    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-11-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:6:5-79
-11-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:6:22-76
+11-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:6:5-79
+11-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:6:22-76
 12    <uses-permission android:name="android.permission.INTERNET" />
-12-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:7:5-67
-12-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:7:22-64
+12-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:7:5-67
+12-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:7:22-64
 13
 14    <uses-feature
-14-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:9:5-11:35
+14-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:9:5-11:35
 15        android:name="android.hardware.bluetooth_le"
-15-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:10:9-53
+15-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:10:9-53
 16        android:required="true" />
-16-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:11:9-32
+16-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:11:9-32
 17
 18    <uses-permission
-18-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:13:5-68
+18-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:13:5-68
 19        android:name="android.permission.BLUETOOTH"
-19-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:13:22-65
+19-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:13:22-65
 20        android:required="false" />
-20-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:12:9-33
+20-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:12:9-33
 21    <uses-permission
-21-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:14:5-74
+21-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:14:5-74
 22        android:name="android.permission.BLUETOOTH_ADMIN"
-22-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:14:22-71
+22-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:14:22-71
 23        android:required="false" />
-23-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:15:9-33
+23-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:15:9-33
 24    <uses-permission android:name="android.permission.VIBRATE" />
-24-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:15:5-66
-24-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:15:22-63
+24-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:15:5-66
+24-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:15:22-63
 25    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-25-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:16:5-78
-25-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:16:22-76
+25-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:16:5-78
+25-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:16:22-76
 26    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-26-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:17:5-81
-26-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:17:22-78
+26-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:17:5-81
+26-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:17:22-78
 27    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-27-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:16:5-81
-27-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:16:22-78
+27-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:16:5-81
+27-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:16:22-78
 28
 29    <application
-29-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:20:5-56:19
+29-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:20:5-56:19
 30        android:allowBackup="true"
-30-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:21:9-35
+30-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:21:9-35
 31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-31-->[androidx.core:core:1.5.0] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\cc5e9dcdc56dc39042f72c501235e83f\core-1.5.0\AndroidManifest.xml:24:18-86
+31-->[androidx.core:core:1.5.0] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\00023e0b1cf8efd79c5635a4f0a61ac7\transformed\core-1.5.0\AndroidManifest.xml:24:18-86
 32        android:debuggable="true"
 33        android:icon="@mipmap/ic_launcher"
-33-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:22:9-43
+33-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:22:9-43
 34        android:label="@string/app_title"
-34-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:23:9-42
+34-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:23:9-42
 35        android:roundIcon="@mipmap/ic_launcher_round"
-35-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:24:9-54
+35-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:24:9-54
 36        android:supportsRtl="true"
-36-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:25:9-35
+36-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:25:9-35
 37        android:testOnly="true"
 38        android:theme="@style/AppTheme"
-38-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:26:9-40
+38-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:26:9-40
 39        android:usesCleartextTraffic="true" >
-39-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:27:9-44
+39-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:27:9-44
 40        <activity
-40-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:28:9-32:20
+40-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:28:9-32:20
 41            android:name="com.wooti.tech.activity.BleTestActivity"
-41-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:29:13-53
+41-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:29:13-53
 42            android:windowSoftInputMode="adjustPan|adjustResize" >
-42-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:30:13-65
+42-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:30:13-65
 43        </activity>
 44        <activity
-44-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:33:9-41:20
+44-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:33:9-41:20
 45            android:name="com.wooti.tech.activity.main.MainActivity"
-45-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:34:13-55
+45-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:34:13-55
 46            android:windowSoftInputMode="adjustPan|adjustResize" >
-46-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:35:13-65
+46-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:35:13-65
 47            <intent-filter>
-47-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:36:13-40:29
+47-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:36:13-40:29
 48                <action android:name="android.intent.action.MAIN" />
-48-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:37:17-69
-48-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:37:25-66
+48-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:37:17-69
+48-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:37:25-66
 49
 50                <category android:name="android.intent.category.LAUNCHER" />
-50-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:39:17-77
-50-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:39:27-74
+50-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:39:17-77
+50-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:39:27-74
 51            </intent-filter>
 52        </activity>
 53        <activity
-53-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:42:9-45:15
+53-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:42:9-45:15
 54            android:name="com.wooti.tech.activity.controll.ControllActivity"
-54-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:43:13-63
+54-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:43:13-63
 55            android:windowSoftInputMode="adjustResize" />
-55-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:44:13-55
+55-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:44:13-55
 56
 57        <receiver
-57-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:47:9-55:20
+57-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:47:9-55:20
 58            android:name="com.wooti.tech.receiver.NetworkReceiver"
-58-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:48:13-67
+58-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:48:13-67
 59            android:enabled="true"
-59-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:49:13-35
+59-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:49:13-35
 60            android:exported="false" >
-60-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:50:13-37
+60-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:50:13-37
 61            <intent-filter android:priority="100" >
-61-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:51:13-54:29
-61-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:51:28-50
+61-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:51:13-54:29
+61-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:51:28-50
 62                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
-62-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:52:17-79
-62-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:52:25-76
+62-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:52:17-79
+62-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:52:25-76
 63                <action android:name="android.net.wifi.STATE_CHANGE" />
-63-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:53:17-72
-63-->D:\Software\wooriworkspace\SmartFoundationConstructionForSimdo\SmartFoundationConstructionForSNB\app\src\main\AndroidManifest.xml:53:25-69
+63-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:53:17-72
+63-->C:\Users\USER\StudioProjects\pdam_v2\app\src\main\AndroidManifest.xml:53:25-69
 64            </intent-filter>
 65        </receiver>
 66        <receiver
-66-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:20:9-28:20
+66-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:20:9-28:20
 67            android:name="org.altbeacon.beacon.startup.StartupBroadcastReceiver"
-67-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:21:13-81
+67-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:21:13-81
 68            android:exported="false" >
-68-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:22:13-37
+68-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:22:13-37
 69            <intent-filter>
-69-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:23:13-27:29
+69-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:23:13-27:29
 70                <action android:name="android.intent.action.BOOT_COMPLETED" />
-70-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:24:17-79
-70-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:24:25-76
+70-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:24:17-79
+70-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:24:25-76
 71                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
-71-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:25:17-87
-71-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:25:25-84
+71-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:25:17-87
+71-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:25:25-84
 72                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
-72-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:26:17-90
-72-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:26:25-87
+72-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:26:17-90
+72-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:26:25-87
 73            </intent-filter>
 74        </receiver>
 75
 76        <service
-76-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:30:9-35:38
+76-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:30:9-35:38
 77            android:name="org.altbeacon.beacon.service.BeaconService"
-77-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:31:13-70
+77-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:31:13-70
 78            android:enabled="true"
-78-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:32:13-35
+78-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:32:13-35
 79            android:exported="false"
-79-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:33:13-37
+79-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:33:13-37
 80            android:isolatedProcess="false"
-80-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:34:13-44
+80-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:34:13-44
 81            android:label="beacon" />
-81-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:35:13-35
+81-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:35:13-35
 82        <service
-82-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:36:9-39:40
+82-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:36:9-39:40
 83            android:name="org.altbeacon.beacon.BeaconIntentProcessor"
-83-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:37:13-70
+83-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:37:13-70
 84            android:enabled="true"
-84-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:38:13-35
+84-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:38:13-35
 85            android:exported="false" />
-85-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:39:13-37
+85-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:39:13-37
 86        <service
-86-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:40:9-50:19
+86-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:40:9-50:19
 87            android:name="org.altbeacon.beacon.service.ScanJob"
-87-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:41:13-64
+87-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:41:13-64
 88            android:exported="false"
-88-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:42:13-37
+88-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:42:13-37
 89            android:permission="android.permission.BIND_JOB_SERVICE" >
-89-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:43:13-69
+89-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:43:13-69
 90            <meta-data
-90-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:44:13-46:45
+90-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:44:13-46:45
 91                android:name="immediateScanJobId"
-91-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:45:17-50
+91-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:45:17-50
 92                android:value="208352939" />
-92-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:46:17-42
+92-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:46:17-42
 93            <meta-data
-93-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:47:13-49:45
+93-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:47:13-49:45
 94                android:name="periodicScanJobId"
-94-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:48:17-49
+94-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:48:17-49
 95                android:value="208352940" />
-95-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:49:17-42
+95-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:49:17-42
 96        </service>
 97        <service
-97-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:51:9-58:19
+97-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:51:9-58:19
 98            android:name="org.altbeacon.bluetooth.BluetoothTestJob"
-98-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:52:13-68
+98-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:52:13-68
 99            android:exported="false"
-99-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:53:13-37
+99-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:53:13-37
 100            android:permission="android.permission.BIND_JOB_SERVICE" >
-100-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:54:13-69
+100-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:54:13-69
 101            <meta-data
-101-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:55:13-57:46
+101-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:55:13-57:46
 102                android:name="jobId"
-102-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:56:17-37
+102-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:56:17-37
 103                android:value="1799803768" />
-103-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\silve\.gradle\caches\transforms-2\files-2.1\deeb84d4f5d0ae44822774183468b901\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:57:17-43
+103-->[org.altbeacon:android-beacon-library:2.19.2] C:\Users\USER\StudioProjects\pdam_sdb\gradle\caches\transforms-3\3729e50588a2639dbc4d919aa7f56242\transformed\jetified-android-beacon-library-2.19.2\AndroidManifest.xml:57:17-43
 104        </service>
 105    </application>
 106

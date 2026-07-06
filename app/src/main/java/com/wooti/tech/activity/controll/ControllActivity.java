@@ -53,7 +53,6 @@ import android.view.animation.Animation;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
-import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ExpandableListView;
 import android.widget.LinearLayout;
@@ -72,26 +71,25 @@ import com.wooti.tech.databinding.ActivityControllBinding;
 import com.wooti.tech.databinding.PenetrationListviewItemBinding;
 import com.wooti.tech.databinding.PieceListviewItemBinding;
 import com.wooti.tech.databinding.TonListviewItemBinding;
-import com.wooti.tech.db.DBHandlerOfFallMeter;
 import com.wooti.tech.db.DBHandlerOfPenetration;
 import com.wooti.tech.db.DBHandlerOfPiece;
 import com.wooti.tech.db.DBHandlerOfReport;
 import com.wooti.tech.db.DBHandlerOfSndCount;
 import com.wooti.tech.dialog.AutoMeasureDialog;
 import com.wooti.tech.dialog.AutoMeasureDialogIn;
-import com.wooti.tech.dialog.CameraDialog;
 import com.wooti.tech.domain.Penetration;
 import com.wooti.tech.domain.Report;
 import com.wooti.tech.domain.SndCount;
 import com.wooti.tech.domain.report.Piece;
 import com.wooti.tech.domain.Ton;
-import com.wooti.tech.domain.report.SqlFallMeter;
 import com.wooti.tech.domain.report.SqlPenetration;
 import com.wooti.tech.domain.report.SqlPiece;
 import com.wooti.tech.dialog.sharedPref.SharedPrefKeys;
 import com.wooti.tech.dialog.sharedPref.SharedPrefManager;
 import com.wooti.tech.util.NetworkStatus;
 import com.wooti.tech.dialog.CustomCountDownTimer;
+import com.wooti.tech.util.util.BluetoothDeviceConfig;
+import com.wooti.tech.util.util.CountProcessor;
 import com.wooti.tech.util.util.DateUtil;
 import com.wooti.tech.util.util.MathUtill;
 import com.wooti.tech.util.util.Utill;
@@ -101,6 +99,7 @@ import java.lang.reflect.Type;
 import java.text.DecimalFormat;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Timer;
 import java.util.TimerTask;
@@ -251,7 +250,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
     private DBHandlerOfPiece dbHandlerOfPiece;
 
-    private DBHandlerOfFallMeter dbHandlerOfFallMeter;
+    //private DBHandlerOfFallMeter dbHandlerOfFallMeter;
 
     private DBHandlerOfSndCount dbHandlerOfSndCount;
 
@@ -297,6 +296,10 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
     private Handler scanHandler = new Handler();
 
+    private static int maxDropValue = Integer.MIN_VALUE; // 현재까지의 최대값
+
+    private CountProcessor countProcessor;
+
 
     // Device scan callback.
     private BluetoothAdapter.LeScanCallback bludtoothScanCallback = new BluetoothAdapter.LeScanCallback() {
@@ -308,1253 +311,28 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 return;
             }
 
-
-            Log.e("SCAN", "SCAN중 : " + bleManager.getMap().size());
-
             if (device.getName() != null) {
-                if(device.getName().contains("ED")) {
 
-                    Log.e("HJLEE12", "SCAN중 : " + bleManager.getMap().size());
+                if (device.getName().contains("ED")) {
 
-                    if(isAdd(device)){
-                        if(device.getName().contains("ED-BT")) {
+                    Log.e("HJLEE", "device.getName() : " + device.getAddress());
 
-                            if(sharedBlueNo.equals("1")){
-                                if (device.getAddress().equals("DA:8F:72:48:F9:05")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("2")){
-                                if (device.getAddress().equals("D5:7A:35:0C:9F:A8")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("3")){
-                                if (device.getAddress().equals("D5:81:42:A6:97:A3")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("4")){
-                                if (device.getAddress().equals("E9:6D:41:30:49:AE")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("5")){
-                                if (device.getAddress().equals("E4:CA:9C:34:A2:F9")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("6")){
-                                if (device.getAddress().equals("E5:A8:D3:13:3B:7F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("7")){
-                                if (device.getAddress().equals("C8:F3:58:29:81:4F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("8")){
-                                if (device.getAddress().equals("D2:F5:DF:D3:FC:9B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("9")){
-                                if (device.getAddress().equals("E9:9B:9A:74:73:C1")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("10")){
-                                if (device.getAddress().equals("EC:45:25:5E:EE:F1")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("11")){
-                                if (device.getAddress().equals("E4:40:5C:37:AA:22")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("12")){
-                                if (device.getAddress().equals("CB:B9:AD:7F:02:08")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("13")){
-                                if (device.getAddress().equals("FE:19:EE:A0:50:59")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("14")){
-                                if (device.getAddress().equals("E2:DF:94:8B:5B:16")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("15")){
-                                if (device.getAddress().equals("D9:83:36:F9:A0:7B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("16")){
-                                if (device.getAddress().equals("E0:05:37:F9:8A:87")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("17")){
-                                if (device.getAddress().equals("C2:BF:10:B5:FB:9E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("18")){
-                                if (device.getAddress().equals("FA:C8:51:42:87:16")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("19")){
-                                if (device.getAddress().equals("ED:85:25:24:89:29")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("20")){
-                                if (device.getAddress().equals("F8:82:B5:37:6F:FE")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("21")){
-                                if (device.getAddress().equals("CE:4D:86:1E:DE:5D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("22")){
-                                if (device.getAddress().equals("C3:C9:14:AD:0D:3D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("23")){
-                                if (device.getAddress().equals("E4:0C:9D:B7:72:AC")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("24")){
-                                if (device.getAddress().equals("DC:89:21:13:C8:40")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("25")){
-                                if (device.getAddress().equals("D3:EB:81:BC:65:F3")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("26")){
-                                if (device.getAddress().equals("EF:F0:41:D6:A3:DD")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("27")){
-                                if (device.getAddress().equals("EE:A7:CB:58:06:04")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("28")){
-                                if (device.getAddress().equals("CD:E2:5F:EB:1B:5A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("29")){
-                                if (device.getAddress().equals("EA:2A:0D:EC:26:28")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("30")){
-                                if (device.getAddress().equals("D7:8F:33:DB:AF:85")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("31")){
-                                if (device.getAddress().equals("E6:BA:44:A4:C0:99")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("32")){
-                                if (device.getAddress().equals("DB:CF:E5:DB:9E:2F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("33")){
-                                if (device.getAddress().equals("C5:B8:C1:73:86:53")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("34")){
-                                if (device.getAddress().equals("C6:C5:C3:D9:5F:CE")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("35")){
-                                if (device.getAddress().equals("C2:1A:67:4F:39:35")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("36")){
-                                if (device.getAddress().equals("D6:8D:91:AF:27:BC")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("37")){
-                                if (device.getAddress().equals("DE:D6:96:57:D9:F8")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("38")){
-                                if (device.getAddress().equals("D6:03:FE:9C:31:86")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("39")){
-                                if (device.getAddress().equals("DD:D6:9B:3D:94:EE")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("40")){
-                                if (device.getAddress().equals("CE:6A:22:47:CB:AA")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("41")){
-                                if (device.getAddress().equals("E1:73:E7:75:81:C4")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("42")){
-                                if (device.getAddress().equals("F9:F3:8D:A3:B4:BB")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("43")){
-                                if (device.getAddress().equals("D1:AE:7A:E3:BA:78")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("44")){
-                                if (device.getAddress().equals("E3:11:D8:61:6B:F4")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("45")){
-                                if (device.getAddress().equals("C1:11:EC:FE:3C:71")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("46")){
-                                if (device.getAddress().equals("ED:FA:DF:FC:9B:AC")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("47")){
-                                if (device.getAddress().equals("E6:3E:5F:91:14:F7")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("48")){
-                                if (device.getAddress().equals("E5:83:7F:DD:CF:9E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("49")){
-                                if (device.getAddress().equals("CA:17:C7:78:03:B5")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("50")){
-                                if (device.getAddress().equals("DD:18:E6:62:BF:7B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("51")){
-                                if (device.getAddress().equals("EE:2B:C5:52:06:C4")){
-                                    Log.e("DTEST", "??");
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("52")){
-                                if (device.getAddress().equals("F7:E6:7B:23:4C:7F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("53")){
-                                if (device.getAddress().equals("C7:6E:29:2F:DB:9C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("54")){
-                                if (device.getAddress().equals("E9:F6:B4:FA:BA:F1")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("55")){
-                                if (device.getAddress().equals("D2:27:61:1F:B2:45")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("56")){
-                                if (device.getAddress().equals("C1:E9:E2:A2:96:94")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("57")){
-                                if (device.getAddress().equals("DD:A6:F9:25:C8:2D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("58")){
-                                if (device.getAddress().equals("D3:A9:EB:E6:43:89")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("59")){
-                                if (device.getAddress().equals("FD:67:78:8E:10:D9")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("60")){
-                                if (device.getAddress().equals("C5:22:FC:C3:93:EE")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("61")){
-                                if (device.getAddress().equals("E6:E6:17:B2:C7:72")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("62")){
-                                if (device.getAddress().equals("EC:4A:C9:42:D9:78")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("63")){
-                                if (device.getAddress().equals("C8:A8:11:3C:84:E0")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("64")){
-                                if (device.getAddress().equals("F1:33:2E:A6:17:45")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("65")){
-                                if (device.getAddress().equals("E1:64:70:4A:03:B6")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("66")){
-                                if (device.getAddress().equals("E9:63:E3:42:96:7A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("67")){
-                                if (device.getAddress().equals("FA:72:F8:72:2C:C7")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("68")){
-                                if (device.getAddress().equals("FC:9E:1A:A3:89:4C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("69")){
-                                if (device.getAddress().equals("F7:A6:55:7A:B6:BD")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("70")){
-                                if (device.getAddress().equals("E0:8F:70:40:D0:1F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("71")){
-                                if (device.getAddress().equals("D3:0F:21:42:6C:12")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("72")){
-                                if (device.getAddress().equals("DF:47:39:0A:96:69")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("73")){
-                                if (device.getAddress().equals("F9:A9:70:DE:BB:B9")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("74")){
-                                if (device.getAddress().equals("F3:D9:BC:54:0A:37")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("75")){
-                                if (device.getAddress().equals("DC:F2:E5:F5:AF:15")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("76")){
-                                if (device.getAddress().equals("C2:80:39:4D:60:0E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("77")){
-                                if (device.getAddress().equals("E7:B3:15:41:94:42")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("78")){
-                                if (device.getAddress().equals("F0:57:7A:60:8B:22")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("79")){
-                                if (device.getAddress().equals("E6:BF:E9:E5:D5:94")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("80")){
-                                if (device.getAddress().equals("C3:1E:C8:76:C9:89")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("81")){
-                                if (device.getAddress().equals("DC:CF:8C:04:94:90")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("82")){
-                                if (device.getAddress().equals("D9:C5:0E:77:70:20")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("83")){
-                                if (device.getAddress().equals("FE:91:75:DB:A8:6A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("84")){
-                                if (device.getAddress().equals("C0:50:01:C0:88:BC")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("85")){
-                                if (device.getAddress().equals("DA:54:08:28:8E:0E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("86")){
-                                if (device.getAddress().equals("CA:4B:D4:CF:47:D6")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("87")){
-                                if (device.getAddress().equals("F5:41:E6:88:D7:E5")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("88")){
-                                if (device.getAddress().equals("C7:DF:BD:D4:E4:E9")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("89")){
-                                if (device.getAddress().equals("EE:C2:2F:8C:07:FE")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("90")){
-                                if (device.getAddress().equals("F4:85:14:8E:69:15")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("91")){
-                                if (device.getAddress().equals("E0:9A:45:BF:BA:8E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("92")){
-                                if (device.getAddress().equals("F3:0A:F2:34:2C:3D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("93")){
-                                if (device.getAddress().equals("C9:CB:AC:C2:C8:36")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("94")){
-                                if (device.getAddress().equals("DF:15:80:83:A7:E9")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("95")){
-                                if (device.getAddress().equals("EE:85:5B:74:75:AF")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("96")){
-                                if (device.getAddress().equals("D6:45:01:C8:BA:5D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("97")){
-                                if (device.getAddress().equals("E2:56:65:66:38:2E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("98")){
-                                if (device.getAddress().equals("E6:4A:0C:08:84:A0")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("99")){
-                                if (device.getAddress().equals("C4:A7:01:94:EC:1E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("100")){
-                                if (device.getAddress().equals("DE:5D:47:56:6C:D3")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("101")){
-                                if (device.getAddress().equals("DA:95:F3:48:2A:D4")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("102")){
-                                if (device.getAddress().equals("F8:B9:C2:F3:DA:3E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("103")){
-                                if (device.getAddress().equals("F0:DB:CE:82:3B:8B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("104")){
-                                if (device.getAddress().equals("D5:6A:2E:D0:16:31")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("105")){
-                                if (device.getAddress().equals("F5:E5:C0:44:C8:09")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("106")){
-                                if (device.getAddress().equals("CB:A6:75:11:3B:39")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("107")){
-                                if (device.getAddress().equals("FD:C0:AA:64:08:E5")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("108")){
-                                if (device.getAddress().equals("D0:D4:34:70:03:E2")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("109")){
-                                if (device.getAddress().equals("DE:79:3F:D1:D5:88")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("110")){
-                                if (device.getAddress().equals("F8:9F:1A:80:5A:94")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("111")){
-                                if (device.getAddress().equals("C1:5B:DB:C4:3E:5C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("112")){
-                                if (device.getAddress().equals("F6:B1:B7:D8:2D:43")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("113")){
-                                if (device.getAddress().equals("E7:89:7E:78:2D:FE")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("114")){
-                                if (device.getAddress().equals("C0:AF:47:6F:C0:9F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("115")){
-                                if (device.getAddress().equals("CB:D8:26:53:B6:E0")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("116")){
-                                if (device.getAddress().equals("EB:3B:79:41:60:FD")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("117")){
-                                if (device.getAddress().equals("DF:79:BD:5E:85:BA")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("118")){
-                                if (device.getAddress().equals("E7:16:B6:04:D2:9F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("119")){
-                                if (device.getAddress().equals("C8:18:A2:DD:2E:C7")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("120")){
-                                if (device.getAddress().equals("CC:F8:A6:12:60:5F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("121")){
-                                if (device.getAddress().equals("F7:DF:22:32:DE:EA")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("122")){
-                                if (device.getAddress().equals("C7:F6:CC:A0:56:63")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("123")){
-                                if (device.getAddress().equals("D5:5F:44:D1:F1:D0")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("124")){
-                                if (device.getAddress().equals("CF:AA:E2:30:F5:6A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("125")){
-                                if (device.getAddress().equals("F6:D4:62:06:73:DC")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("126")){
-                                if (device.getAddress().equals("D9:93:60:07:DF:AD")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("127")){
-                                if (device.getAddress().equals("F0:01:52:59:82:C0")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("128")){
-                                if (device.getAddress().equals("EE:8B:94:FC:5D:1D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("129")){
-                                if (device.getAddress().equals("D8:91:6C:3E:C4:91")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("130")){
-                                if (device.getAddress().equals("CA:8C:66:E5:02:6A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("131")){
-                                if (device.getAddress().equals("C9:8D:7E:B9:91:29")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("132")){
-                                if (device.getAddress().equals("EF:B8:C9:84:B2:32")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("133")){
-                                if (device.getAddress().equals("C6:35:E9:37:58:7C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("134")){
-                                if (device.getAddress().equals("F7:AF:2D:6A:96:B4")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("135")){
-                                if (device.getAddress().equals("F6:C6:85:17:B8:3C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("136")){
-                                if (device.getAddress().equals("D8:83:A6:94:1D:A3")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("200")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:50")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("201")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:2E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("202")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:52")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("203")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:53")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("204")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:4E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("205")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:1A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("206")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:59")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("207")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:5D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("208")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:51")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("209")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:4F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("210")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:12")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("211")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:5C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("212")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:58")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("213")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:5A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("214")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:81")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("215")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:37")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("216")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:56")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("217")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:54")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("218")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:57")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("219")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:61")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("220")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:9F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("221")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:1C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("222")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:99")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("223")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:AB")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("224")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:8C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("225")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:9A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("226")){
-                                if(device.getAddress().equals("5C:F2:86:45:E3:FA")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("227")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:AD")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("228")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:91")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("229")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:A3")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("230")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:92")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("231")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:0B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("232")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:A4")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("233")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:9B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("234")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:95")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("235")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:B1")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("236")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:A8")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("237")){
-                                if(device.getAddress().equals("5C:F2:86:45:E3:FB")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("238")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:20")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("239")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:24")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("240")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:5B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("241")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:55")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("242")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:7B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("243")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:6E")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("244")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:66")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("245")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:68")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("246")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:65")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("247")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:6C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("248")){
-                                if(device.getAddress().equals("5C:F2:86:45:E9:92")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("249")){
-                                if(device.getAddress().equals("5C:F2:86:45:E8:6F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("250")){
-                                if(device.getAddress().equals("5C:F2:86:45:E7:28")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("251")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:84")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("252")){
-                                if(device.getAddress().equals("5C:F2:86:45:E9:A9")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("253")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:77")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("254")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:7A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("255")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:63")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("256")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:80")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("257")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:72")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("258")){
-                                if(device.getAddress().equals("5C:F2:86:45:E8:66")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("259")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:71")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("260")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:85")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("261")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:75")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("262")){
-                                if(device.getAddress().equals("5C:F2:86:45:E9:C6")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("263")){
-                                if(device.getAddress().equals("5C:F2:86:45:E8:51")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("264")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:6A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("265")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:93")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("266")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:EE")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("267")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:DA")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("268")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:3A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("269")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:2B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("270")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:1C")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("271")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:0F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("272")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:AA")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("273")){
-                                //else if(device.getAddress().equals("5C:F2:86:46:BF:95")){
-
-                                if(device.getAddress().equals("5C:F2:86:46:BF:FA")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("274")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:7D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("275")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:28")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("276")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:C1")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("277")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:E2")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("278")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:F0")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("279")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:E7")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("280")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:21")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("281")){
-                                //  else if(device.getAddress().equals("5C:F2:86:46:BF:80")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:F6")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("282")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:25")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("283")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:7D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("284")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:FC")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("285")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:86")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("286")){
-                                //else if(device.getAddress().equals("5C:F2:86:46:C0:23")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:1F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("287")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:8A")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("288")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:76")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("289")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:F1")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("290")){
-                                if(device.getAddress().equals("5C:F2:86:45:E9:8D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("291")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:8B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("292")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:60")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("293")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:9B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("294")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:17")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("295")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:69")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("296")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:0B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("297")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:2F")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("298")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:83")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("299")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:88")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("300")){
-                                if(device.getAddress().equals("5C:F2:86:46:BF:E3")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("301")){
-                                if(device.getAddress().equals("5C:F2:86:45:E9:7B")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("302")){
-                                if(device.getAddress().equals("5C:F2:86:45:E9:A3")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("303")){
-                                if(device.getAddress().equals("5C:F2:86:45:E4:89")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("304")){
-                                if(device.getAddress().equals("5C:F2:86:46:C0:1D")){
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("305")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:EC")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("306")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:81")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("307")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:77")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("308")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:20")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("309")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:D0")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("310")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:72")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("311")) {
-                                if (device.getAddress().equals("5C:F2:86:45:E9:BA")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("312")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:2A")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("313")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:DD")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("314")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:38")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("315")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:A0")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("316")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:B2")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("317")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:05")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("318")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:96")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("319")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:91")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("320")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:3F")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("321")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:B3")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("322")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:01")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("323")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:71")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }else if(sharedBlueNo.equals("324")) {
-                                if (device.getAddress().equals("5C:F2:86:45:E4:70")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("325")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:B5")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("326")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:7C")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("327")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:24")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("328")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:A3")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("329")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:AB")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("330")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:A6")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("331")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:A4")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("332")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:A2")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("333")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:D8")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("334")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:D3")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("335")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:FE")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("336")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:9B")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("337")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:A5")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("338")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:F4")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("339")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:B0")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("340")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:AC")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("341")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:F3")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("342")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:39")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("343")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:CB")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("344")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:DE")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("345")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:9E")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("346")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:9D")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("347")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:A7")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("348")) {
-                                if (device.getAddress().equals("5C:F2:86:46:C0:03")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("349")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:99")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("350")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:A5")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("351")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:86")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("352")) {
-                                if (device.getAddress().equals("5C:F2:86:46:BF:C3")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-                            else if(sharedBlueNo.equals("353")) {
-                                if (device.getAddress().equals("5C:F2:86:46:FC:93")) {
-                                    bleManager.connectToDevice(device);
-                                }
-                            }
-
-                            Log.e("LEEHJ", device.getAddress());
+                    if (isAdd(device) && device.getName().contains("ED-BT")) {
+                        // 🔹 sharedBlueNo 값에 대응되는 MAC 주소를 가져옴
+                        String targetAddress = BluetoothDeviceConfig.getAddress(sharedBlueNo);
+                        // 🔹 존재하고, 스캔된 장치의 MAC과 일치하면 연결 시도
+                        if (targetAddress != null && targetAddress.equals(device.getAddress())) {
                             bleManager.connectToDevice(device);
-                        }else if(device.getName().contains("ED-SIMDO")){
-                            bleManager.connectToDevice(device);
-                            Log.e("HJLEE12", "ADD ED-SIMDO: " + device.getName() + " : " + bleManager.getMapSize());
-                        }else if(device.getName().contains("ED-DROP")) {
-                            bleManager.connectToDevice(device);
-                            Log.e("HJLEE12", "ADD ED-DROP: " + device.getName() + " : " + bleManager.getMapSize());
                         }
-
+                    }else if(device.getName().contains("ED-DROP")) {
+                        bleManager.connectToDevice(device);
                     }
-                    //scanDeviceList.add(device.getName());
-                    Log.e("HJLEE12", "List size: " + bleManager.getMapSize());
                 }
             }
+
         }
     };
 
-    private void calBalance(Float measureValue){
-        double balanceStandard = 0;
-        double bottomBarcodeM = 0;
-        double result = 0;
-
-        try{
-
-            balanceStandard = Double.parseDouble(binding.balanceStandard.getText().toString() != null ? binding.balanceStandard.getText().toString() : "0");
-
-            bottomBarcodeM = Double.parseDouble(binding.bottomBarcodeM.getText().toString()  != null ? binding.bottomBarcodeM.getText().toString() : "0");
-
-            result =  balanceStandard - measureValue - bottomBarcodeM;
-
-            DecimalFormat form = new DecimalFormat("#.#");
-
-            binding.balance.setText(form.format(result));
-
-        }catch (Exception e){
-            e.printStackTrace();
-            Log.e("LEEHJ", "ERROR CATCH");
-        }
-    }
 
     public boolean isAdd(BluetoothDevice device){
         boolean flag = true;
@@ -1573,56 +351,30 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         public void onReceive(Context context, Intent intent) {
 
             final String action = intent.getAction();
-
-            Log.e("HJLEE ACTION", "action : " + action);
-
-
             if (BLEManager.ACTION_GATT_CONNECTED.equals(action)) {
                 updateConnectionState(true);
                 mBTConnectionStartTime = SystemClock.elapsedRealtime();
                 //Toast.makeText(getApplicationContext(), " 연결되었습니다." + bleManager.getConnectedDevices(), Toast.LENGTH_SHORT).show();
-                binding.connectDeviceLength.setText("");
             } else if (BLEManager.ACTION_GATT_DISCONNECTED.equals(action)) {
                 updateConnectionState(false);
             } else if (BLEManager.ACTION_GATT_SERVICES_DISCOVERED.equals(action)) {
-                //Toast.makeText(getApplicationContext(), "ACTION_GATT_SERVICES_DISCOVERED", Toast.LENGTH_SHORT).show();
-                //for (BluetoothDevice bluetoothDevice: bleManager.getConnectedDevices()) {
-                //    displayGattServices(bleManager.getSupportedGattServices(bluetoothDevice), bluetoothDevice);
-                //}
+
             } else if (BLEManager.ACTION_DATA_AVAILABLE.equals(action)) {
+                //Log.e("PDAMV2", "in ACTION_DATA_AVAILABLE");
                 try {
                     if (measureResult) {
                         if(bleVersion == "new"){
                             //WOORI
                             String rb = intent.getStringExtra(BLEManager.EXTRA_DATA);
                             gReadByte = gReadByte.concat(rb);
-                            Log.e("LEEHJ", "gReadByte : " + gReadByte);
+                            //Log.e("LEEHJ", "gReadByte : " + gReadByte);
                             if (gReadByte.contains("\r\n")) {
                                 String readByte = gReadByte;
-                                Log.e("LEEHJ", "readByte : " + readByte);
+                                //Log.e("LEEHJ", "readByte : " + readByte);
                                 gReadByte = "";
                                 if (!readByte.contains("#READ_START")) {
-                                    //if (readByte.contains("#READ") && (readByte.split(",").length == 3)) {
-                                    //if (readByte.contains("#READ")) {
                                     String str[] = readByte.split(",");
                                     final float realValue = Float.parseFloat(str[1]) * 1000;
-
-                                    Log.e("LEEHJ", doingBalanceCheck  + " <<<");
-
-                                    if(doingBalanceCheck){
-                                        Log.e("LEEHJ", "CHECK");
-                                        doingBalanceCheck = false;
-                                        binding.balanceStandard.setText(String.format("%.1f", Float.parseFloat(str[1]) * 1000));
-                                        if (dialog != null) {
-                                            dialog.dismiss();
-                                        }
-                                        Log.e("LEEHJ", "realValue : " + realValue);
-                                        return;
-                                    }else{
-                                        //신규 잔량 계산 로직
-                                        calBalance(realValue);
-                                    }
-
                                     try {
                                         Log.e("AUTOSTOP", "123456");
                                         autoMeasureDialog.onMeasureStopCallOfOutside();
@@ -1666,22 +418,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                                                 presenter.getTonItems(tonAbsractCommonAdapter.data);
                                             }
                                             penetrationAbsractCommonAdapter.data.add(new Penetration(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(form.format(cValue)).replaceAll("-", "")));
-                                            Log.e("HJLEETON", "1 : " + String.valueOf(calDanish(cValue)));
-                                            double calValue = 0;
-                                            try{
-                                                calValue = (Integer.parseInt(binding.fallTic.getText().toString()) * Double.parseDouble(binding.fallStandardcm.getText().toString())) * 0.01;
-                                            }catch (Exception e){
-
-                                            }
-                                            DecimalFormat fm = new DecimalFormat("#.#");
-                                            //tonAbsractCommonAdapter.data.add(new Ton(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(fm.format(calValue))));
-                                            int fallTic = 0;
-                                            try{
-                                                fallTic = Integer.parseInt(binding.fallTic.getText().toString());
-                                            }catch (Exception e){
-                                                fallTic = 0;
-                                            }
-                                            tonAbsractCommonAdapter.data.add(new Ton(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(fallTic)));
+                                            tonAbsractCommonAdapter.data.add(new Ton(String.valueOf(calDanish(cValue))));
                                         } else {
                                             if (penetrationAbsractCommonAdapter.data.size() > 9) {
                                                 penetrationAbsractCommonAdapter.data.remove(0);
@@ -1690,25 +427,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                                                 presenter.getTonItems(tonAbsractCommonAdapter.data);
                                             }
                                             penetrationAbsractCommonAdapter.data.add(new Penetration(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(form.format(cValue))));
-                                            Log.e("HJLEETON", "2 : " + String.valueOf(calDanish(cValue)));
-                                            //tonAbsractCommonAdapter.data.add(new Ton(String.valueOf(calDanish(cValue))));
-                                            double calValue = 0;
-                                            try{
-                                                calValue = (Integer.parseInt(binding.fallTic.getText().toString()) * Double.parseDouble(binding.fallStandardcm.getText().toString())) * 0.01;
-                                            }catch (Exception e){
-
-                                            }
-
-                                            DecimalFormat fm = new DecimalFormat("#.#");
-                                            //tonAbsractCommonAdapter.data.add(new Ton(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(fm.format(calValue))));
-                                            int fallTic = 0;
-                                            try{
-                                                fallTic = Integer.parseInt(binding.fallTic.getText().toString());
-                                            }catch (Exception e){
-                                                fallTic = 0;
-                                            }
-
-                                            tonAbsractCommonAdapter.data.add(new Ton(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(fallTic)));
+                                            tonAbsractCommonAdapter.data.add(new Ton(String.valueOf(calDanish(cValue))));
                                         }
                                         penetrationAbsractCommonAdapter.notifyDataSetChanged();
                                         tonAbsractCommonAdapter.notifyDataSetChanged();
@@ -1716,46 +435,40 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                                         if (dialog != null) {
                                             dialog.dismiss();
                                         }
-
                                     }
                                     count++;
-                                    onClickStartDrop(null);
-
                                 }
-
                             }
-
                         }else{
+
                             String readByte = intent.getStringExtra(BLEManager.EXTRA_DATA);
                             if (!readByte.contains("#READ_START")) {
-                                Log.e("LEEHJ", "gReadByte--ss : " + readByte);
+                                //Log.e("PDAMV2", "gReadByte--ss : " + readByte);
                                 String str[] = readByte.split(",");
                                 final float realValue = Float.parseFloat(str[1]) * 1000;
+                                //0.4845
 
-                                if(doingBalanceCheck){
-                                    Log.e("LEEHJ", "CHECK");
-                                    doingBalanceCheck = false;
-                                    binding.balanceStandard.setText(String.format("%.1f", Float.parseFloat(str[1]) * 1000));
-                                    if (dialog != null) {
-                                        dialog.dismiss();
-                                    }
-                                    Log.e("LEEHJ", "realValue : " + realValue);
-                                    return;
-                                }else{
-                                    calBalance(realValue);
-                                }
+                                //Log.e("PDAMV2", "realValue : " + realValue);
+                                //Log.e("PDAMV2", "count : " + count);
 
                                 try {
                                     autoMeasureDialog.onMeasureStopCallOfOutside();
                                 } catch (Exception e) {}
                                 if (count == 0) {
                                     initValue = realValue;
+                                    ////Log.e("PDAMV2", )
                                     if (dialog != null) {
                                         dialog.dismiss();
                                     }
                                     setMeasureBtnBackgroudchange("green");
                                 } else {
                                     float cValue = initValue - realValue;
+
+
+                                    //Log.e("PDAMV2", "initValue : " + initValue);
+                                    //Log.e("PDAMV2", "realValue : " + realValue);
+                                    //Log.e("PDAMV2", "cValue : " + cValue);
+
                                     if (cValue == 0) {
                                         if (dialog != null) {
                                             dialog.dismiss();
@@ -1783,24 +496,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                                             presenter.getTonItems(tonAbsractCommonAdapter.data);
                                         }
                                         penetrationAbsractCommonAdapter.data.add(new Penetration(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(form.format(cValue)).replaceAll("-", "")));
-                                        //tonAbsractCommonAdapter.data.add(new Ton(String.valueOf(calDanish(cValue))));
-
-
-                                        double calValue = 0;
-                                        try{
-                                            calValue = (Integer.parseInt(binding.fallTic.getText().toString()) * Double.parseDouble(binding.fallStandardcm.getText().toString())) * 0.01;
-                                        }catch (Exception e){
-
-                                        }
-                                        DecimalFormat fm = new DecimalFormat("#.#");
-                                        //tonAbsractCommonAdapter.data.add(new Ton(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(fm.format(calValue))));
-                                        int fallTic = 0;
-                                        try{
-                                            fallTic = Integer.parseInt(binding.fallTic.getText().toString());
-                                        }catch (Exception e){
-                                            fallTic = 0;
-                                        }
-                                        tonAbsractCommonAdapter.data.add(new Ton(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(fallTic)));
+                                        tonAbsractCommonAdapter.data.add(new Ton(String.valueOf(calDanish(cValue))));
                                     } else {
                                         if (penetrationAbsractCommonAdapter.data.size() > 9) {
                                             penetrationAbsractCommonAdapter.data.remove(0);
@@ -1809,23 +505,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                                             presenter.getTonItems(tonAbsractCommonAdapter.data);
                                         }
                                         penetrationAbsractCommonAdapter.data.add(new Penetration(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(form.format(cValue))));
-                                        //tonAbsractCommonAdapter.data.add(new Ton(String.valueOf(calDanish(cValue))));
-
-                                        double calValue = 0;
-                                        try{
-                                            calValue = (Integer.parseInt(binding.fallTic.getText().toString()) * Double.parseDouble(binding.fallStandardcm.getText().toString())) * 0.01;
-                                        }catch (Exception e){
-
-                                        }
-                                        DecimalFormat fm = new DecimalFormat("#.#");
-                                        //tonAbsractCommonAdapter.data.add(new Ton(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(fm.format(calValue))));
-                                        int fallTic = 0;
-                                        try{
-                                            fallTic = Integer.parseInt(binding.fallTic.getText().toString());
-                                        }catch (Exception e){
-                                            fallTic = 0;
-                                        }
-                                        tonAbsractCommonAdapter.data.add(new Ton(generateNewItem(penetrationAbsractCommonAdapter.data.size()), String.valueOf(fallTic)));
+                                        tonAbsractCommonAdapter.data.add(new Ton(String.valueOf(calDanish(cValue))));
                                     }
                                     penetrationAbsractCommonAdapter.notifyDataSetChanged();
                                     tonAbsractCommonAdapter.notifyDataSetChanged();
@@ -1836,142 +516,11 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
                                 }
                                 count++;
-                                onClickStartDrop(null);
                             }
                         }
                     }
                 } catch (Exception e) {
                     Log.e("HJLEE", e.toString());
-                }
-            }else if(BLEManager.ACTION_SIMDO_DATA_AVAILABLE.equals(action)){
-
-                try{
-                    String nrb = intent.getStringExtra(BLEManager.EXTRA_DATA);
-                    Log.e("HJLEE READ", "심도측정기는 0 :  " + nrb);
-                    gSimdoReadByte = gSimdoReadByte.concat(nrb);
-                    if (gSimdoReadByte.contains("\r")) {
-                        String readByte2 = gSimdoReadByte;
-                        gSimdoReadByte = "";
-                        Log.e("HJLEE READ", "심도측정기는 1 :  " + readByte2);
-                        Log.e("HJLEE READ", "심도측정기는 2 :  " + readByte2.split(",")[1].trim());
-
-                        try{
-                            //setBluetoothStatus(true, "ED-SIMDO");
-                            simdoValue = Integer.parseInt(readByte2.split(",")[1].trim());
-
-                            /*if(simdoMaxCount < simdoValue){
-                                simdoMaxCount = simdoValue;
-                            }*/
-
-                        }catch (Exception e){
-                            //simdoValue = 0;
-                        }
-
-                        if(simdoValue == 0){
-
-                            new Handler(Looper.getMainLooper()).post(() -> {
-                                // 텍스트 뷰의 텍스트를 변경합니다.
-                                //binding.drillingDepth.setText("0");
-
-                                double screw = 0;
-                                double realtimeValue = 0;
-                                try{
-                                    screw = Double.parseDouble(binding.screw.getText().toString());
-                                    realtimeValue = (0 * 0.01) - screw;
-                                }catch (Exception e){
-                                    screw = 0;
-                                    realtimeValue = 0;
-                                }
-                                //binding.realtimeDrillingDepthCnt.setText(String.valueOf(realtimeValue));
-                                binding.drillingDepthCnt.setText("0");
-
-
-                            });
-                        }else{
-                            simdoValue = Integer.parseInt(readByte2.split(",")[1].trim());
-                            /*if(simdoMaxCount < simdoValue){
-                                simdoMaxCount = simdoValue;
-                            }*/
-                            double tacoStandard = 0;
-                            int cnt = 0;
-                            try{
-                                tacoStandard = Double.parseDouble(binding.tacoStandard.getText().toString());
-                            }catch (Exception e) {
-                                tacoStandard = 0;
-                            }
-
-                            double finalTacoStandard = tacoStandard;
-                            new Handler(Looper.getMainLooper()).post(() -> {
-                                // 텍스트 뷰의 텍스트를 변경합니다.
-                                double calValue = (simdoValue * finalTacoStandard) * 0.01;
-                                if(simdoMaxMeter < calValue){
-                                    simdoMaxMeter = calValue;
-                                }
-
-                                if(simdoMaxCount < simdoValue){
-                                    simdoMaxCount = simdoValue;
-                                }
-
-                               /* if(calValue < 1.5){
-                                  Log.e("SIMDOMETER", "reset");
-                                  simdoMaxMeter = 0;
-                                  simdoMaxCount = 0;
-                                }*/
-                                Log.e("SIMDOMETER", "simdoMaxMeter : " + simdoMaxMeter + ", calValue : " + calValue);
-
-                                double screw = 0;
-                                try{
-                                    screw = Double.parseDouble(binding.screw.getText().toString());
-                                }catch (Exception e){
-                                    screw = 0;
-                                }
-
-                                double calDrillValue = calValue - screw;
-
-                                binding.drillingDepth.setText( String.format("%.1f", simdoMaxMeter));
-                                //binding.realtimeDrillingDepthCnt.setText(String.valueOf(calDrillValue));
-                                binding.drillingDepthCnt.setText(String.valueOf(simdoValue));
-
-                                binding.bigo.setText(String.format("%.2f", simdoMaxMeter) + " , " + String.valueOf(simdoMaxCount));
-                            });
-
-                        }
-
-                        //double calValue2 = (simdoValue * Double.parseDouble(binding.tacoStandard.getText().toString())) * 0.01;
-                        //Log.e("SIMDOMM", "calValue : " + calValue2 + ", simdoValue : " + simdoValue);
-                        //
-
-
-                        gSimdoReadByte = "";
-                    }
-                }catch (Exception e){
-                    e.printStackTrace();
-                    Log.e("HJLEE READ", "EX");
-                }
-            }else if(BLEManager.ACTION_DROP_DATA_AVAILABLE.equals(action)){
-                try{
-                    String nrb = intent.getStringExtra(BLEManager.EXTRA_DATA);
-
-                    gDropReadByte = gDropReadByte.concat(nrb);
-                    if (gDropReadByte.contains("\r")) {
-                        String readByte2 = gDropReadByte;
-                        gDropReadByte = "";
-
-                        try{
-                            dropValue = Integer.parseInt(readByte2.split(",")[1].trim());
-                        }catch (Exception e){
-
-                        }
-
-                        if(dropMaxCount < dropValue){
-                            dropMaxCount = dropValue;
-                        }
-                        binding.fallTic.setText(String.valueOf(dropMaxCount));
-
-                    }
-                }catch (Exception e){
-                    e.printStackTrace();
-                    Log.e("HJLEE READ", "EX");
                 }
             }
         }
@@ -1985,16 +534,16 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             Log.e(TAG, "BLE scan started");
             bluetoothAdapter.startLeScan(bludtoothScanCallback);
 
-            // 30초 후에 스캔 중지
+
             scanHandler.postDelayed(() -> {
                 bluetoothAdapter.stopLeScan(bludtoothScanCallback);
                 Log.e(TAG, "BLE scan stopped");
 
-                // 10초 대기 후 다시 스캔
+
                 scanHandler.postDelayed(() -> {
                     scanLeDevice(true); // 다시 스캔
-                }, 2000); // 10초 대기
-            }, 5000); // 30초 대기
+                }, 2000);
+            }, 5000);
         } else {
             bluetoothAdapter.stopLeScan(bludtoothScanCallback);
         }
@@ -2070,7 +619,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
         for (BluetoothDevice bluetoothDevice : bleManager.getConnectedDevices()) {
 
-            Log.e("HJLEE RESET", bluetoothDevice.getName());
+            //Log.e("HJLEE RESET", bluetoothDevice.getName());
 
             if(bluetoothDevice.getName().equals("ED-SIMDO")) {
 
@@ -2078,7 +627,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
                 for (BluetoothGattService gattCharacteristic : gattCharacteristics) {
 
-                    if (gattCharacteristic.getUuid().toString().matches(SampleGattAttributes.WOORI_PARENT_UUID)) {
+                    if (gattCharacteristic.getUuid().toString().matches("0000fff0-0000-1000-8000-00805f9b34fb")) {
 
                         Log.e("HJLEE TEST", "매칭 OK");
                         BluetoothGattCharacteristic writeCharacteristic;
@@ -2106,7 +655,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
     public void dropResetCharacteristic() {
 
-        //Toast.makeText(getApplicationContext(), "reset", Toast.LENGTH_SHORT).show();
+        Toast.makeText(getApplicationContext(), "ED-DROP RESET", Toast.LENGTH_SHORT).show();
 
         for (BluetoothDevice bluetoothDevice: bleManager.getConnectedDevices()) {
 
@@ -2116,7 +665,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
                 for (BluetoothGattService gattCharacteristic : gattCharacteristics) {
 
-                    if (gattCharacteristic.getUuid().toString().matches(SampleGattAttributes.WOORI_PARENT_UUID)) {
+                    if (gattCharacteristic.getUuid().toString().matches("0000fff0-0000-1000-8000-00805f9b34fb")) {
 
                         Log.e("HJLEE TEST", "매칭 OK");
                         BluetoothGattCharacteristic writeCharacteristic;
@@ -2132,9 +681,12 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                         Log.e("HJLEE", "전송합니다.");
                         bleManager.writeCharacteristic(bluetoothDevice, writeCharacteristic);
                         Log.e("HJLEE TEST", "보냈음");
-
+                        //maxDropValue = 0;
+                        //maxDropValue = Integer.MIN_VALUE; // 또는 0으로 초기화도 가능
+                        //binding.fallTic.setText(String.valueOf(maxDropValue));
                         break;
                     }
+
                 }
             }
         }
@@ -2149,20 +701,24 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 if(deviceName.contains("ED-BT")){
                     binding.connectBluetooth.setBackgroundDrawable(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_green_bluetooth));
                     connected = true;
-                }else if(deviceName.contains("ED-SIMDO")){
+                }
+                /*else if(deviceName.contains("ED-SIMDO")){
                     binding.connectSimdoBluetooth.setBackgroundDrawable(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_green_bluetooth));
+                    binding.connectDropBluetooth.setBackgroundDrawable(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_green_bluetooth));
                 }else if(deviceName.contains("ED-DROP")){
                     binding.connectDropBluetooth.setBackgroundDrawable(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_green_bluetooth));
-                }
+                }*/
             } else {
                 if(deviceName.contains("ED-BT")){
                     binding.connectBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_green_bluetooth));
                     connected = true;
-                }else if(deviceName.contains("ED-SIMDO")){
+                }
+                /*else if(deviceName.contains("ED-SIMDO")){
                     binding.connectSimdoBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_green_bluetooth));
+                    binding.connectDropBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_green_bluetooth));
                 }else if(deviceName.contains("ED-DROP")){
                     binding.connectDropBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_green_bluetooth));
-                }
+                }*/
             }
         } else {
             final int sdk = android.os.Build.VERSION.SDK_INT;
@@ -2170,21 +726,24 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 if(deviceName.contains("ED-BT")){
                     binding.connectBluetooth.setBackgroundDrawable(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
                     connected = false;
-                }else if(deviceName.contains("ED-SIMDO")){
+                }
+                /*else if(deviceName.contains("ED-SIMDO")){
                     binding.connectSimdoBluetooth.setBackgroundDrawable(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
+                    binding.connectDropBluetooth.setBackgroundDrawable(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
                 }else if(deviceName.contains("ED-DROP")){
                     binding.connectDropBluetooth.setBackgroundDrawable(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
-                }
+                }*/
             } else {
                 if(deviceName.contains("ED-BT")){
                     binding.connectBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
                     connected = false;
-                }else if(deviceName.contains("ED-SIMDO")){
-                    binding.connectSimdoBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
-                }else
-                if(deviceName.contains("ED-DROP")){
-                    binding.connectDropBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
                 }
+                /*else if(deviceName.contains("ED-SIMDO")){
+                    binding.connectDropBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
+                    binding.connectSimdoBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
+                }else if(deviceName.contains("ED-DROP")){
+                    binding.connectDropBluetooth.setBackground(ContextCompat.getDrawable(getApplicationContext(), R.drawable.ic_red_bluetooth));
+                }*/
             }
         }
     }
@@ -2365,6 +924,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         Gson gson = new Gson();
         try{
             String penetrationValueJson = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_PIECE_VALUES);
+
             if(!penetrationValueJson.equals("")){
                 pieceAbsractCommonAdapter.data.clear();
                 Type penetrationType = new TypeToken<ArrayList<Penetration>>(){}.getType();
@@ -2443,13 +1003,22 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         presenter.getPeiceItems();
         presenter.getTonItems();
 
-
         //registerReceiver(networkReceiver, intentFilter);
         registerReceiver(mGattUpdateReceiver, makeGattUpdateIntentFilter());
 
+
+        countProcessor = new CountProcessor();
+        countProcessor.setOnMinDetectedListener(new CountProcessor.OnMinDetectedListener() {
+            @Override
+            public void onMinDetected(int max, int min) {
+                runOnUiThread(() -> {
+                    //Toast.makeText(ControllActivity.this, "최저점 도달! 버튼을 눌러 저장하세요.", Toast.LENGTH_LONG).show();
+                });
+            }
+        });
         //블루투스 관련
         //블루투스시작
-        bleManager = new BLEManager(this);
+        bleManager = new BLEManager(this, countProcessor);
         bleManager.resetMap();
         // 예를 들어 BLE 작업이 완료된 후 Broadcast를 보내는 경우
         Intent intent = new Intent("com.example.ACTION_CUSTOM_BROADCAST");
@@ -2498,7 +1067,6 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             bleVersion = "origin";
         }
 
-        bleVersion = "new";
 
         binding.currentDatetime.setText(DateUtil.getCurrentDateTime());
 
@@ -2514,7 +1082,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
         dbHandlerReport = new DBHandlerOfReport(getApplicationContext());
         dbHandlerOfPiece = new DBHandlerOfPiece(getApplicationContext());
-        dbHandlerOfFallMeter = new DBHandlerOfFallMeter(getApplicationContext());
+        //dbHandlerOfFallMeter = new DBHandlerOfFallMeter(getApplicationContext());
         dbHandlerPenetration = new DBHandlerOfPenetration(getApplicationContext());
         dbHandlerOfSndCount = new DBHandlerOfSndCount(getApplicationContext());
 
@@ -2581,12 +1149,12 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
         String modulusElasticity = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_MODULUS_ELASTICITY);
         if (modulusElasticity.length() > 0) {
-            binding.screw.setText(modulusElasticity);
+            binding.modulusElasticity.setText(modulusElasticity);
         }
 
         String crossSection = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_CROSS_SECTION);
         if (crossSection.length() > 0) {
-            binding.tacoStandard.setText(crossSection);
+            binding.crossSection.setText(crossSection);
         }
 
 
@@ -2600,7 +1168,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             binding.intrusionDepth.setText(intructionDepth);
         }
 
-        String screw = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_SCREW);
+        /*String screw = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_SCREW);
         if (screw.length() > 0) {
             binding.screw.setText(screw);
         }
@@ -2608,15 +1176,15 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         String tacoStandard = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_TACO_STANDARD);
         if (tacoStandard.length() > 0) {
             binding.tacoStandard.setText(tacoStandard);
-        }
+        }*/
 
 
-        String dropStandard = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_DROP_STANDARD);
+       /* String dropStandard = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_DROP_STANDARD);
         if (dropStandard.length() > 0) {
             binding.fallStandardcm.setText(dropStandard);
-        }
+        }*/
 
-        String bigo = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_BIGO);
+       /* String bigo = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_BIGO);
         if (bigo.length() > 0) {
             binding.bigo.setText(bigo);
         }
@@ -2630,7 +1198,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         String bottomBarcodeM = sharedPrefManager.getStringExtra(SharedPrefKeys.SHARED_BOTTOM_BARCODE_M);
         if (bottomBarcodeM.length() > 0) {
             binding.bottomBarcodeM.setText(bottomBarcodeM);
-        }
+        }*/
 
 
 
@@ -2647,26 +1215,16 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         }
 
         changeEditTextMode(binding.pileStandard);
-        changeEditTextMode(binding.tacoStandard);
-        changeEditTextMode(binding.fallStandardcm);
+        changeEditTextMode(binding.crossSection);
         changeEditTextMode(binding.drillingDepth);
         changeEditTextMode(binding.intrusionDepth);
         // changeEditTextMode(binding.balance);
 
         changeEditTextMode(binding.hammaT);
         changeEditTextMode(binding.fallMeter);
-        changeEditTextMode(binding.fallTic);
 
         changeEditTextMode(binding.hammaEfficiency);
-        changeEditTextMode(binding.screw);
-
-        changeEditTextMode(binding.bigo);
-
-        //changeEditTextMode(binding.screw);
-
-        changeEditTextMode(binding.tacoStandard);
-        changeEditTextMode(binding.balanceStandard);
-        changeEditTextMode(binding.bottomBarcodeM);
+        changeEditTextMode(binding.modulusElasticity);
 
         setSpinner();
 
@@ -2703,10 +1261,10 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             }
         });
 
-        binding.screw.addTextChangedListener(new TextWatcher() {
+        binding.modulusElasticity.addTextChangedListener(new TextWatcher() {
             @Override
             public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-                binding.screw.setError(null);
+                binding.modulusElasticity.setError(null);
             }
 
             @Override
@@ -2721,7 +1279,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                     sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_MODULUS_ELASTICITY, s.toString());
                 } catch (NumberFormatException e) {
                     try {
-                        binding.screw.setText(binding.screw.getText().delete(binding.screw.getText().length() - 1, binding.screw.getText().length()));
+                        binding.modulusElasticity.setText(binding.modulusElasticity.getText().delete(binding.modulusElasticity.getText().length() - 1, binding.modulusElasticity.getText().length()));
                     } catch (IndexOutOfBoundsException ex) {
 
                     }
@@ -2730,10 +1288,10 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         });
 
 
-       /* binding.tacoStandard.addTextChangedListener(new TextWatcher() {
+        binding.crossSection.addTextChangedListener(new TextWatcher() {
             @Override
             public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-                binding.tacoStandard.setError(null);
+                binding.crossSection.setError(null);
             }
 
             @Override
@@ -2748,14 +1306,13 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                     sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_CROSS_SECTION, s.toString());
                 } catch (NumberFormatException e) {
                     try {
-                        binding.tacoStandard.setText(binding.tacoStandard.getText().delete(binding.tacoStandard.getText().length() - 1, binding.tacoStandard.getText().length()));
+                        binding.crossSection.setText(binding.crossSection.getText().delete(binding.crossSection.getText().length() - 1, binding.crossSection.getText().length()));
                     } catch (IndexOutOfBoundsException ex) {
 
                     }
                 }
             }
-        });*/
-
+        });
         binding.hammaT.addTextChangedListener(new TextWatcher() {
             @Override
             public void beforeTextChanged(CharSequence s, int start, int count, int after) {
@@ -2893,24 +1450,36 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                     }
                 }
 
-                /** 2024-12-18일 잔량 자동측정을 위해 아래 내용을 주석처리함.
-                 *  - 기존 잔량입력 로직 잔량을 자동 측정을 사용하지 않는 경우 아래 로직을 살려야함. **/
-                //DecimalFormat form = new DecimalFormat("#.#");
-                //binding.balance.setText(form.format(Float.parseFloat(binding.totalConnectWidth.getText().toString()) - iDepth));
+                //  Log.e("HJLEE1", "iDepth : " + iDepth);
+                DecimalFormat form = new DecimalFormat("#.#");
+                binding.balance.setText(form.format(Float.parseFloat(binding.totalConnectWidth.getText().toString()) - iDepth));
+                getTotalTonValue();
 
-                /** 2024-11-13일 낙하높이 측정을 위해 아래 내용을 주석처리함.**/
-                //getTotalTonValue();
-                //for (int i = 0; i < penetrationAbsractCommonAdapter.data.size(); i++) {
-                //    if (Float.parseFloat(penetrationAbsractCommonAdapter.data.get(i).getPenetrationValue()) == 0) {
-                //        tonAbsractCommonAdapter.data.get(i).setValue(String.valueOf(calDanish(Float.parseFloat("0"))));
-                //    } else {
-                //        tonAbsractCommonAdapter.data.get(i).setValue(String.valueOf(calDanish(Float.parseFloat(penetrationAbsractCommonAdapter.data.get(i).getPenetrationValue()))));
-                //    }
-                //}
-                //tonAbsractCommonAdapter.notifyDataSetChanged();
-                /** 여기까지.**/
-                //수정 심도관련
-                //binding.drillingDepth.setText(binding.intrusionDepth.getText().toString());
+                for (int i = 0; i < penetrationAbsractCommonAdapter.data.size(); i++) {
+                    if (Float.parseFloat(penetrationAbsractCommonAdapter.data.get(i).getPenetrationValue()) == 0) {
+                        tonAbsractCommonAdapter.data.get(i).setValue(String.valueOf(calDanish(Float.parseFloat("0"))));
+                    } else {
+                        tonAbsractCommonAdapter.data.get(i).setValue(String.valueOf(calDanish(Float.parseFloat(penetrationAbsractCommonAdapter.data.get(i).getPenetrationValue()))));
+                    }
+                }
+                tonAbsractCommonAdapter.notifyDataSetChanged();
+
+                //if (dDepth < iDepth) {
+                   /* ControllActivity.super.showBasicOneBtnPopup(null, "관입 깊이가 천공깊이보다 많은 수가 입력되었습니다. 이대로 진행하시겠습니까?")
+                            .setNegativeButton("아니오", new DialogInterface.OnClickListener() {
+                                @Override
+                                public void onClick(DialogInterface dialog, int which) {
+                                    binding.intrusionDepth.setText("");
+                                    dialog.dismiss();
+                                }
+                            }).setPositiveButton("예", new DialogInterface.OnClickListener() {
+                        @Override
+                        public void onClick(DialogInterface dialog, int which) {
+                            dialog.dismiss();
+                        }
+                    }).show();*/
+                // }
+                binding.drillingDepth.setText(binding.intrusionDepth.getText().toString());
             }
         });
 
@@ -2941,12 +1510,8 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 }
 
                 float balance = Float.parseFloat(totalConnectWidth) - Float.parseFloat(intrusionDepth);
-
-
-                /** 2024-12-18일 잔량 자동측정을 위해 아래 내용을 주석처리함.
-                 *  - 기존 잔량입력 로직 잔량을 자동 측정을 사용하지 않는 경우 아래 로직을 살려야함. **/
-                //DecimalFormat form = new DecimalFormat("#.#");
-                //binding.balance.setText(form.format(balance));
+                DecimalFormat form = new DecimalFormat("#.#");
+                binding.balance.setText(form.format(balance));
 
             }
         });
@@ -3051,94 +1616,6 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         });
 
 
-        binding.bigo.addTextChangedListener(new TextWatcher() {
-            @Override
-            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-
-            }
-
-            @Override
-            public void onTextChanged(CharSequence s, int start, int before, int count) {
-
-            }
-
-            @Override
-            public void afterTextChanged(Editable s) {
-                sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_BIGO, s.toString());
-            }
-        });
-
-
-        binding.tacoStandard.addTextChangedListener(new TextWatcher() {
-            @Override
-            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-
-            }
-
-            @Override
-            public void onTextChanged(CharSequence s, int start, int before, int count) {
-
-            }
-
-            @Override
-            public void afterTextChanged(Editable s) {
-                sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_TACO_STANDARD, s.toString());
-            }
-        });
-
-        binding.balanceStandard.addTextChangedListener(new TextWatcher() {
-            @Override
-            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-
-            }
-
-            @Override
-            public void onTextChanged(CharSequence s, int start, int before, int count) {
-
-            }
-
-            @Override
-            public void afterTextChanged(Editable s) {
-                sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_BALANCE_STANDARD, s.toString());
-            }
-        });
-
-        binding.bottomBarcodeM.addTextChangedListener(new TextWatcher() {
-            @Override
-            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-
-            }
-
-            @Override
-            public void onTextChanged(CharSequence s, int start, int before, int count) {
-
-            }
-
-            @Override
-            public void afterTextChanged(Editable s) {
-                sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_BOTTOM_BARCODE_M, s.toString());
-            }
-        });
-
-
-        binding.fallStandardcm.addTextChangedListener(new TextWatcher() {
-            @Override
-            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-
-            }
-
-            @Override
-            public void onTextChanged(CharSequence s, int start, int before, int count) {
-
-            }
-
-            @Override
-            public void afterTextChanged(Editable s) {
-                sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_DROP_STANDARD, s.toString());
-            }
-        });
-
-
         binding.intrusionDepth.addTextChangedListener(new TextWatcher() {
             @Override
             public void beforeTextChanged(CharSequence s, int start, int count, int after) {
@@ -3224,26 +1701,26 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
             }
         });
-        
-      /*  binding.tacoStandard.setOnFocusChangeListener(new View.OnFocusChangeListener() {
-            @Override
-            public void onFocusChange(View view, boolean hasFocus) {
-                if (hasFocus) {
-                    showOpenDialog(ControllActivity.this, binding.tacoStandard, "파일단면을 입력하세요.");
-                }
-                binding.tacoStandard.clearFocus();
-            }
-        });*/
 
-       /* binding.screw.setOnFocusChangeListener(new View.OnFocusChangeListener() {
+        binding.crossSection.setOnFocusChangeListener(new View.OnFocusChangeListener() {
             @Override
             public void onFocusChange(View view, boolean hasFocus) {
                 if (hasFocus) {
-                    showOpenDialog(ControllActivity.this, binding.screw, "스크류 길이를 입력하세요.");
+                    showOpenDialog(ControllActivity.this, binding.crossSection, "파일단면을 입력하세요.");
                 }
-                binding.screw.clearFocus();
+                binding.crossSection.clearFocus();
             }
-        });*/
+        });
+
+        binding.modulusElasticity.setOnFocusChangeListener(new View.OnFocusChangeListener() {
+            @Override
+            public void onFocusChange(View view, boolean hasFocus) {
+                if (hasFocus) {
+                    showOpenDialog(ControllActivity.this, binding.modulusElasticity, "탄성계수를 입력하세요.");
+                }
+                binding.modulusElasticity.clearFocus();
+            }
+        });
 
         binding.hammaEfficiency.setOnFocusChangeListener(new View.OnFocusChangeListener() {
             @Override
@@ -3282,7 +1759,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
 
         //위치
-        /*binding.bigo.setOnFocusChangeListener(new View.OnFocusChangeListener() {
+        binding.bigo.setOnFocusChangeListener(new View.OnFocusChangeListener() {
             @Override
             public void onFocusChange(View v, boolean hasFocus) {
                 if (hasFocus) {
@@ -3290,7 +1767,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 }
                 binding.bigo.clearFocus();
             }
-        });*/
+        });
 
         binding.method.addTextChangedListener(new TextWatcher() {
             @Override
@@ -3405,7 +1882,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         for (Report report : list) {
             reportIdx = report.getReportIdx();
             report.setPiece(dbHandlerOfPiece.selectOne(report.getReportIdx()));
-            report.setTons(dbHandlerOfFallMeter.selectOne(report.getReportIdx()));
+            //report.setTons(dbHandlerOfFallMeter.selectOne(report.getReportIdx()));
             report.setPenetrations(dbHandlerPenetration.selectOne(report.getReportIdx()));
             report.setReportIdx(null);
             reportIdxs[i] = reportIdx;
@@ -3605,6 +2082,8 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             }
         }
         //리셋을 한다.
+        //dropResetCharacteristic();
+        //maxDropValue = 0;
 
     }
 
@@ -3617,12 +2096,13 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         if (S < 0) {
             S = Math.abs(S);
         }
+
         float EH = Float.parseFloat(Utill.stringNullCheck(binding.hammaEfficiency.getText().toString()) ? binding.hammaEfficiency.getText().toString() : "0");
         float WR = Float.parseFloat(Utill.stringNullCheck(binding.hammaT.getText().toString()) ? binding.hammaT.getText().toString() : "0");
         float H = Float.parseFloat(Utill.stringNullCheck(binding.fallMeter.getText().toString()) ? binding.fallMeter.getText().toString() : "0");
         float L = Float.parseFloat(Utill.stringNullCheck(binding.intrusionDepth.getText().toString()) ? binding.intrusionDepth.getText().toString() : "0");
-        float A = Float.parseFloat(Utill.stringNullCheck(binding.tacoStandard.getText().toString()) ? binding.tacoStandard.getText().toString() : "0");
-        float E = Float.parseFloat(Utill.stringNullCheck(binding.screw.getText().toString()) ? binding.screw.getText().toString() : "0");
+        float A = Float.parseFloat(Utill.stringNullCheck(binding.crossSection.getText().toString()) ? binding.crossSection.getText().toString() : "0");
+        float E = Float.parseFloat(Utill.stringNullCheck(binding.modulusElasticity.getText().toString()) ? binding.modulusElasticity.getText().toString() : "0");
 
         double RU = MathUtill.calDanish(EH, WR, (H * 100), (L * 100), A, E, (S / 10));
         if (Double.isInfinite(RU)) {
@@ -3630,6 +2110,9 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         } else if (Double.isNaN(RU)) {
             return 0;
         } else {
+            //  return RU;
+            //return String.valueOf((RU * 9.8) / 3);
+            //return Double.parseDouble(String.format("%.0f",(RU * 9.8) / 3));
             return Double.parseDouble(String.format("%.0f",(RU * 9.8)));
         }
     }
@@ -3641,8 +2124,8 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         float WR = Float.parseFloat(Utill.stringNullCheck(binding.hammaT.getText().toString()) ? binding.hammaT.getText().toString() : "0");
         float H = Float.parseFloat(Utill.stringNullCheck(binding.fallMeter.getText().toString()) ? binding.fallMeter.getText().toString() : "0");
         float L = Float.parseFloat(Utill.stringNullCheck(binding.intrusionDepth.getText().toString()) ? binding.intrusionDepth.getText().toString() : "0");
-        float A = Float.parseFloat(Utill.stringNullCheck(binding.tacoStandard.getText().toString()) ? binding.tacoStandard.getText().toString() : "0");
-        float E = Float.parseFloat(Utill.stringNullCheck(binding.screw.getText().toString()) ? binding.screw.getText().toString() : "0");
+        float A = Float.parseFloat(Utill.stringNullCheck(binding.crossSection.getText().toString()) ? binding.crossSection.getText().toString() : "0");
+        float E = Float.parseFloat(Utill.stringNullCheck(binding.modulusElasticity.getText().toString()) ? binding.modulusElasticity.getText().toString() : "0");
 
         double RU = MathUtill.calDanish(EH, WR, (H * 100), (L * 100), A, E, (S / 10));
         if (Double.isInfinite(RU)) {
@@ -3650,6 +2133,9 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         } else if (Double.isNaN(RU)) {
             return 0;
         } else {
+            //return RU;
+            //return (RU * 9.8) / 3;
+            //return Double.parseDouble(String.format("%.0f",(RU * 9.8) / 3));
             return Double.parseDouble(String.format("%.0f",(RU * 9.8)));
         }
     }
@@ -3688,20 +2174,11 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             pieceList.add(new Piece(list.getPenetrationNumber(), list.getPenetrationValue()));
         }
         report.setPiece(pieceList);
-
-
-        List<Ton> tonList = new ArrayList<Ton>();
-        for (Ton tList : tonAbsractCommonAdapter.data) {
-            tonList.add(new Ton(tList.getName(), tList.getValue()));
-        }
-        report.setTons(tonList);
-
-
         report.setPenetrations(getTotalPenetrationValueList());
         report.setUltimateBearingCapacity(binding.ultimateBearingCapacity.getText().toString());
-        report.setCrossSection(binding.tacoStandard.getText().toString());
+        report.setCrossSection(binding.crossSection.getText().toString());
         report.setHammaEfficiency(binding.hammaEfficiency.getText().toString());
-        report.setModulusElasticity(binding.screw.getText().toString());
+        report.setModulusElasticity(binding.modulusElasticity.getText().toString());
         report.setBigo(binding.bigo.getText().toString());
 
         Log.e("HJLEE", "report : " + report);
@@ -3716,9 +2193,9 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             dbHandlerOfPiece.insertPiece(new SqlPiece(piece, one.toString()));
         }
 
-        for (Ton ton : tonList) {
+       /* for (Ton ton : tonList) {
             dbHandlerOfFallMeter.insertPiece(new SqlFallMeter(ton, one.toString()));
-        }
+        }*/
         sendResult(true);
 
     }
@@ -3752,25 +2229,13 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             pieceList.add(new Piece(list.getPenetrationNumber(), list.getPenetrationValue()));
         }
 
-        List<Ton> tonList = new ArrayList<Ton>();
-        for(int i = 0; i < tonAbsractCommonAdapter.data.size(); i++){
-            Log.e("SERVERTEST", (i + 1) + "회");
-            tonList.add(new Ton((i + 1) + "회", tonAbsractCommonAdapter.data.get(i).getValue()));
-        }
-
-        report.setTons(tonList);
-
         report.setPiece(pieceList);
         report.setPenetrations(getTotalPenetrationValueList());
-        report.setTons(getTotalTonValueList());
-
         report.setUltimateBearingCapacity(binding.ultimateBearingCapacity.getText().toString());
-        report.setCrossSection("");
+        report.setCrossSection(binding.crossSection.getText().toString());
         report.setHammaEfficiency(binding.hammaEfficiency.getText().toString());
-        report.setModulusElasticity("");
-        report.setBigo(binding.drillingDepthCnt.getText().toString() + "," + binding.tacoStandard.getText().toString()   + "," +  simdoMaxCount );
-        report.setSprCol1(binding.fallStandardcm.getText().toString());
-
+        report.setModulusElasticity(binding.modulusElasticity.getText().toString());
+        report.setBigo(binding.bigo.getText().toString());
 
         Gson gson = new Gson(); // Or use new GsonBuilder().create();
         String json = gson.toJson(report);
@@ -3786,9 +2251,6 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             }
             for (Piece piece : pieceList) {
                 dbHandlerOfPiece.insertPiece(new SqlPiece(piece, one.toString()));
-            }
-            for (Ton ton : tonList) {
-                dbHandlerOfFallMeter.insertPiece(new SqlFallMeter(ton, one.toString()));
             }
             sendResult(true);
         }
@@ -3887,15 +2349,20 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
             @Override
             protected View getUserEditView(final int position, View convertView, ViewGroup parent) {
+
+                Penetration item = pieceAbsractCommonAdapter.data.get(position);
+
                 if (convertView == null) {
                     convertView = pieceAbsractCommonAdapter.inflater.inflate(R.layout.piece_listview_item, null);
                     adapterBinding = DataBindingUtil.bind(convertView);
-                    adapterBinding.setDomain(pieceAbsractCommonAdapter.data.get(position));
+                    //adapterBinding.setDomain(pieceAbsractCommonAdapter.data.get(position));
                     convertView.setTag(adapterBinding);
                 } else {
                     adapterBinding = (PieceListviewItemBinding) convertView.getTag();
-                    adapterBinding.setDomain(pieceAbsractCommonAdapter.data.get(position));
+
                 }
+
+                adapterBinding.setDomain(item);
 
 
                 adapterBinding.value.setTag(adapterBinding.value.getKeyListener());
@@ -3925,9 +2392,10 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 });
 
                 adapterBinding.value.addTextChangedListener(new TextWatcher() {
-                    @Override
+                    /*@Override
                     public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-                        if (position == 0) {
+
+                        if (item == pieceAbsractCommonAdapter.data.get(0)) {
                             // Log.e("HJLEE", "size : " + pieceAbsractCommonAdapter.data.size());
 
                             for (int i = 0; i < pieceAbsractCommonAdapter.data.size(); i++) {
@@ -3938,6 +2406,37 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                             getPieseEditText(position).setError(null);
                         }
 
+                    }*/
+
+                    private EditText getPieseEditTextByItem(Penetration targetItem) {
+                        for (int i = 0; i < pieceAbsractCommonAdapter.data.size(); i++) {
+                            if (pieceAbsractCommonAdapter.data.get(i) == targetItem) {
+                                View child = binding.pieceListview.getChildAt(i);
+                                if (child != null) {
+                                    return child.findViewById(R.id.value);
+                                }
+                            }
+                        }
+                        return null;
+                    }
+
+                    @Override
+                    public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+
+                        // 첫 번째 아이템(item이 첫 번째 데이터인지 확인)
+                        if (position == 0) {
+                            // 모든 EditText 에러 초기화
+                            for (int i = 0; i < pieceAbsractCommonAdapter.data.size(); i++) {
+                                EditText et = getPieseEditTextByItem(pieceAbsractCommonAdapter.data.get(i));
+                                if (et != null) et.setError(null);
+                            }
+                        } else {
+                            // 첫 번째와 현재 item만 에러 초기화
+                            EditText first = getPieseEditTextByItem(pieceAbsractCommonAdapter.data.get(0));
+                            EditText current = getPieseEditTextByItem(item);
+                            if (first != null) first.setError(null);
+                            if (current != null) current.setError(null);
+                        }
                     }
 
                     @Override
@@ -3945,8 +2444,10 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
                     }
 
-                    @Override
+                    /*@Override
                     public void afterTextChanged(Editable s) {
+
+
                         float totalValue = 0;
                         float penertationValue = 0;
                         int connectionLength = 0;
@@ -4051,6 +2552,76 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                             }
                         }
                         savePieces();
+                    }*/
+
+
+                    @Override
+                    public void afterTextChanged(Editable s) {
+
+                        Log.e("PDAMPC", "position : " + position);
+
+                        EditText currentEditText = adapterBinding.value; // 현재 아이템 EditText
+                        boolean isFirstItem = (position == 0);
+
+                        // 입력값이 숫자인지 체크
+                        try {
+                            if (!s.toString().isEmpty()) {
+                                Double.parseDouble(s.toString());
+                            }
+                        } catch (NumberFormatException e) {
+                            if (keyboardTarget.getText().length() > 0) {
+                                keyboardTarget.setText(keyboardTarget.getText().delete(keyboardTarget.getText().length() - 1, keyboardTarget.getText().length()));
+                            }
+                            return; // 잘못된 입력이면 종료
+                        }
+
+                        // 전체 합계 계산 & 값이 있는 아이템 개수 세기
+                        int filledCount = 0;
+                        boolean firstItemHasValue = false;
+                        boolean otherItemsHaveValue = false;
+
+                        for (int i = 0; i < pieceAbsractCommonAdapter.data.size(); i++) {
+                            Penetration p = pieceAbsractCommonAdapter.data.get(i);
+                            if (!p.getPenetrationValue().trim().isEmpty()) {
+                                if(!p.getPenetrationValue().equals("0") ) { // 0 이상은 제외){
+                                    filledCount++;
+                                }
+                                if (i == 0) firstItemHasValue = true;
+                                else otherItemsHaveValue = true;
+                            }
+                        }
+
+                        // **첫 번째 아이템과 나머지 아이템 간의 입력 배타 처리**
+                        if (isFirstItem && otherItemsHaveValue) {
+                            // 다른 줄에 값이 이미 있으면 첫 번째 줄 입력 불가
+                            if (keyboardTarget.getText().length() > 0) {
+                                keyboardTarget.setText("");
+                                return;
+                            }
+                        } else if (!isFirstItem && firstItemHasValue) {
+                            // 첫 번째 줄에 값이 이미 있으면 다른 줄 입력 불가
+                            if (keyboardTarget.getText().length() > 0) {
+                                keyboardTarget.setText("");
+                                return;
+                            }
+                        }
+
+                        // 연결 길이 = 입력된 아이템 수 - 1
+                        int connectionLength = Math.max(0, filledCount - 1);
+                        binding.connectLength.setText(String.valueOf(connectionLength));
+
+                        // 총합 계산
+                        float totalValue = 0f;
+                        for (Penetration p : pieceAbsractCommonAdapter.data) {
+                            try {
+                                float val = Float.parseFloat(p.getPenetrationValue().trim().isEmpty() ? "0" : p.getPenetrationValue().trim());
+                                totalValue += val;
+                            } catch (Exception ignored) {}
+                        }
+
+                        binding.totalConnectWidth.setText(String.valueOf(Math.round(totalValue * 10) / 10.0));
+
+                        savePieces();
                     }
                 });
                 return adapterBinding.getRoot();
@@ -4071,9 +2642,10 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
     }
 
 
+/*
     public void onClickAddCenperPiece(View view) {
 
-        if (pieceAbsractCommonAdapter.data.size() >= 5) {
+        if (pieceAbsractCommonAdapter.data.size() >= 7) {
             //Toast.makeText(getApplicationContext(), "더이상 추가 할 수 없습니다.", Toast.LENGTH_LONG).show();
         } else {
             pieceAbsractCommonAdapter.data.add(pieceAbsractCommonAdapter.data.size() - 1, new Penetration("중단", ""));
@@ -4081,10 +2653,30 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         }
 
     }
+*/
+
+    public void onClickAddCenperPiece(View view) {
+        // 최대 개수 제한
+        if (pieceAbsractCommonAdapter.data.size() >= 7) {
+            Toast.makeText(getApplicationContext(), "더이상 추가할 수 없습니다.", Toast.LENGTH_LONG).show();
+            return;
+        }
+
+        // 마지막 직전에 삽입
+        int insertIndex = Math.max(0, pieceAbsractCommonAdapter.data.size() - 1);
+        pieceAbsractCommonAdapter.data.add(insertIndex, new Penetration("중단", ""));
+
+        pieceAbsractCommonAdapter.notifyDataSetChanged();
+
+        binding.pieceListview.post(() -> binding.pieceListview.smoothScrollToPosition(pieceAbsractCommonAdapter.data.size() - 1));
+    }
 
     public void onClickDeleteCenperPiece(View view) {
 
-        for (int i = 1; i < pieceAbsractCommonAdapter.data.size(); i++) {
+
+        //Log.e("PDAMV2" , "length : " + pieceAbsractCommonAdapter.data.size());
+
+        /*for (int i = 1; i < pieceAbsractCommonAdapter.data.size(); i++) {
 
             View child = binding.pieceListview.getChildAt(i);
             @SuppressLint("WrongViewCast")
@@ -4097,9 +2689,20 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 // binding.connectLength.setText(String.valueOf(i - 1));
                 break;
             }
+        }*/
+
+        for (int i = 1; i < pieceAbsractCommonAdapter.data.size(); i++) {
+            Penetration item = pieceAbsractCommonAdapter.data.get(i);
+            if ("중단".equals(item.getPenetrationNumber())) {
+                pieceAbsractCommonAdapter.data.remove(i);
+                pieceAbsractCommonAdapter.notifyDataSetChanged();
+                return; // 첫 번째 발견만 삭제
+            }
         }
 
 
+        /*
+        my
         int totalConnectionLength = 0;
         float totalConnectionWidth = 0;
         for (int i = 1; i < pieceAbsractCommonAdapter.data.size(); i++) {
@@ -4114,7 +2717,37 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             binding.connectLength.setText(String.valueOf(0));
         }
 
-        binding.totalConnectWidth.setText(String.valueOf(totalConnectionWidth));
+        binding.totalConnectWidth.setText(String.valueOf(totalConnectionWidth));*/
+
+        /* chat gpt */
+        int connectLength = 0;
+        float totalConnectWidth = 0f;
+
+        // penetrationValue 가 유효한 데이터 개수
+        int validCount = 0;
+
+        for (int i = 0; i < pieceAbsractCommonAdapter.data.size(); i++) {
+            String penetration = pieceAbsractCommonAdapter.data.get(i).getPenetrationValue();
+
+            if (penetration != null && !penetration.isEmpty()) {
+                try {
+                    float value = Float.parseFloat(penetration);
+                    if (value > 0 && !penetration.equals("0") ) { // 0 이상은 제외
+                        validCount++;
+                        totalConnectWidth += value;
+                    }
+                } catch (NumberFormatException e) {
+                    // 숫자 변환 실패 시 무시
+                }
+            }
+        }
+
+        // 연결부위 개수 = (유효한 데이터 개수 - 1), 단 음수는 0 처리
+        connectLength = Math.max(0, validCount - 1);
+
+        // UI 반영
+        binding.connectLength.setText(String.valueOf(connectLength));
+        binding.totalConnectWidth.setText(String.valueOf(totalConnectWidth));
     }
 
 
@@ -4425,7 +3058,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
     }
 
 
-    public List<com.wooti.tech.domain.Ton> getTotalTonValueList() {
+    /*public List<com.wooti.tech.domain.Ton> getTotalTonValueList() {
 
         int limitSize = limitCount;
         List<com.wooti.tech.domain.Ton> list = new ArrayList<com.wooti.tech.domain.Ton>();
@@ -4444,7 +3077,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
             }
         }
         return list;
-    }
+    }*/
 
 
     public void onClickPadSendClick(View view) {
@@ -4818,7 +3451,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         } else if (getPieseEditText(0).getText().length() == 0) {
             //단본이 입력되아있지 않음.
             getPieseEditText(0).setError(null);
-            for (int i = 1; i < pieceAbsractCommonAdapter.data.size(); i++) {
+            /*for (int i = 1; i < pieceAbsractCommonAdapter.data.size(); i++) {
                 if (getPieseEditText(i).getText().length() == 0) {
                     showEditTextError(getPieseEditText(i), "입력요소", true);
                     isAllWrite = false;
@@ -4827,7 +3460,31 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
             }
             isAllWrite = true;
-            return true;
+            return true;*/
+
+            boolean hasInput = false;
+            for (int i = 1; i < pieceAbsractCommonAdapter.data.size(); i++) {
+                if (getPieseEditText(i) != null &&
+                        getPieseEditText(i).getText() != null &&
+                        getPieseEditText(i).getText().length() > 0) {
+                    hasInput = true;
+                    break; // 하나라도 입력 있으면 바로 종료
+                }
+            }
+
+            if (hasInput) {
+                isAllWrite = true;
+                return true;
+            } else {
+                // 모두 비어있으면 에러 표시
+                for (int i = 1; i < pieceAbsractCommonAdapter.data.size(); i++) {
+                    if (getPieseEditText(i) != null) {
+                        showEditTextError(getPieseEditText(i), "입력요소", true);
+                    }
+                }
+                isAllWrite = false;
+                return false;
+            }
 
         } else if (getPieseEditText(0).getText().length() > 0) {
             //단본이 입력되있음..
@@ -4855,7 +3512,7 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
 
 
 
-    public boolean isEmptyAllPieseEditText() {
+    /*public boolean isEmptyAllPieseEditText() {
         StringBuilder sb = new StringBuilder();
         if (pieceAbsractCommonAdapter.data.size() <= 0) {
             return false;
@@ -4864,12 +3521,45 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 View view = binding.pieceListview.getChildAt(i);
                 @SuppressLint("WrongViewCast")
                 EditText et = (EditText) view.findViewById(R.id.value);
+                if(et.getText() != null){
+                    sb.append(et.getText().toString());
+                }
+                ////Log.e("PDAMV2", "et text : " + et.getText().toString());
                 sb.append(et.getText().toString());
+
             }
             return sb.toString().length() > 0 ? true : false;
         }
-    }
+    }*/
 
+
+    public boolean isEmptyAllPieseEditText() {
+        StringBuilder sb = new StringBuilder();
+
+        if (pieceAbsractCommonAdapter.data.size() <= 0) {
+            return false;
+        } else {
+            for (int i = 0; i < pieceAbsractCommonAdapter.data.size(); i++) {
+                View view = binding.pieceListview.getChildAt(i);
+
+                if (view == null) {
+                    Log.e("ControllActivity", "Child view at index " + i + " is null!");
+                    continue; // null이면 다음 반복으로
+                }
+
+                EditText et = view.findViewById(R.id.value);
+                if (et == null) {
+                    Log.e("ControllActivity", "EditText with id 'value' not found at index " + i);
+                    continue;
+                }
+
+                String text = et.getText() != null ? et.getText().toString() : "";
+                sb.append(text);
+            }
+
+            return sb.toString().length() > 0;
+        }
+    }
 
     public EditText getPieseEditText(int i) {
         try {
@@ -5163,7 +3853,9 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         Toast.makeText(getApplicationContext(), "DROP RESET", Toast.LENGTH_SHORT).show();
 
         dropResetCharacteristic();
-        dropMaxCount = 0;
+        maxDropValue = 0;
+//dropResetCharacteristic();
+        //
 
         /**cameraDialog.show();
 
@@ -5275,13 +3967,18 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
         //현재위치
         //binding.realtimeDrillingDepthCnt.setText("");
         //타코 CNT 원상태
-        binding.drillingDepthCnt.setText("");
+        //binding.drillingDepthCnt.setText("");
         //심도 0;
         simdoMaxMeter = 0;
         //심도 카운트0;
         simdoMaxCount = 0;
 
         simdoResetCharacteristic();
+
+
+        //        dropResetCharacteristic();
+
+
     }
 
     public void resetPiece(View view) {
@@ -5399,8 +4096,6 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                     autoMeasureDialog.getWindow().setGravity(Gravity.LEFT);
                     autoMeasureDialog.show();
                     autoMeasureDialog.onStart();
-
-
                 }
             }
         }

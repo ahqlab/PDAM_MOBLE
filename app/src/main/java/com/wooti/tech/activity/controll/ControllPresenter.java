@@ -46,7 +46,7 @@ public class ControllPresenter implements ControllIn.Presenter {
         List<Ton> list = new ArrayList<Ton>();
         for (int i = 0; i < data.size(); i++) {
             //list.add(new Penetration((i + 1) + "회", data.get(i).getPenetrationValue()));
-            list.add(new Ton((i + 1) + "회", data.get(i).getValue()));
+            list.add(new Ton(data.get(i).getValue()));
         }
         view.setTonItems(list);
     }

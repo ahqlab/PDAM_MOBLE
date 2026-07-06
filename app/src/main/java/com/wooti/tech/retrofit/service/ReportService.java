@@ -13,9 +13,9 @@ import retrofit2.http.POST;
 
 public interface ReportService {
 
-    @POST("mobile/regist/report4")
+    @POST("mobile/regist/report")
     Call<CommonResponse<Boolean>> sendReport(@Body Report report);
 
-    @POST("mobile/regist/report5")
+    @POST("mobile/regist/report2")
     Call<CommonResponse<Boolean>> sendReport2(@Body List<Report> report);
 }

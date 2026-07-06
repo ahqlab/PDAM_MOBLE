@@ -24,8 +24,8 @@ public class DBHandlerOfDevice {
         this.db = dbHelper.getWritableDatabase();
     }
 
-    public boolean insertDevice(Device device) {
-        Log.e("device", "device : " + device.toString());
+    /*public boolean insertDevice(Device device) {
+        //Log.e("device", "device : " + device.toString());
         ContentValues values = new ContentValues();
         values.put("id", device.getId());
         values.put("lavelNo", device.getLavelNo());
@@ -38,6 +38,26 @@ public class DBHandlerOfDevice {
         values.put("constructionIdx", device.getConstructionIdx());
         return (int) db.insert(TABLE_NAME, null, values) > 0;
 
+    }*/
+
+
+    public boolean insertDevice(Device device) {
+        ContentValues values = new ContentValues();
+
+        // int 필드는 null 걱정 없음 (기본값 0)
+        values.put("id", device.getId());
+        values.put("constructionIdx", device.getConstructionIdx());
+
+        // String 필드는 null-safe 처리
+        values.put("lavelNo", device.getLavelNo() != null ? device.getLavelNo() : "");
+        values.put("bluetoothNo", device.getBluetoothNo() != null ? device.getBluetoothNo() : "");
+        values.put("tabletNo", device.getTabletNo() != null ? device.getTabletNo() : "");
+        values.put("password", device.getPassword() != null ? device.getPassword() : "");
+        values.put("tabletManager", device.getTabletManager() != null ? device.getTabletManager() : "");
+        values.put("startDate", device.getStartDate() != null ? device.getStartDate() : "");
+        values.put("endDate", device.getEndDate() != null ? device.getEndDate() : "");
+
+        return db.insert(TABLE_NAME, null, values) > 0;
     }
 
     public Integer allDelete() {
