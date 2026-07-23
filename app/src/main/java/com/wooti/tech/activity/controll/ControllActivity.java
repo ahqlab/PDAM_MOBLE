@@ -320,8 +320,17 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                     if (isAdd(device) && device.getName().contains("ED-BT")) {
                         // 🔹 sharedBlueNo 값에 대응되는 MAC 주소를 가져옴
                         String targetAddress = BluetoothDeviceConfig.getAddress(sharedBlueNo);
+                        // 🔹 이 비교에 쓰이는 매핑이 서버(캐시 포함)에서 온 것인지, 로컬 하드코딩인지 로그
+                        if (BluetoothDeviceConfig.isFromServer()) {
+                            Log.d("CHECKMAC", "서버에서 MAC ADDRESS를 비교합니다. (source=" + BluetoothDeviceConfig.getSource()
+                                    + ") blueNo=" + sharedBlueNo + ", target=" + targetAddress + ", scanned=" + device.getAddress());
+                        } else {
+                            Log.d("CHECKMAC", "로컬에서 MAC ADDRESS를 비교합니다. (source=LOCAL) blueNo=" + sharedBlueNo
+                                    + ", target=" + targetAddress + ", scanned=" + device.getAddress());
+                        }
                         // 🔹 존재하고, 스캔된 장치의 MAC과 일치하면 연결 시도
                         if (targetAddress != null && targetAddress.equals(device.getAddress())) {
+                            Log.d("CHECKMAC", "정상동작 매칭했습니다. blueNo=" + sharedBlueNo + ", MAC=" + device.getAddress());
                             bleManager.connectToDevice(device);
                         }
                     }else if(device.getName().contains("ED-DROP")) {
@@ -1053,6 +1062,10 @@ public class ControllActivity extends BaseActivity<ControllActivity> implements 
                 builder.show();
             }
         }
+
+        // 오프라인/재로그인 없이 앱을 재시작해도, 직전에 서버에서 받아 캐시해둔 매핑을 복원한다.
+        // (사무실 최초 로그인에서 캐시된 서버 매핑을 현장 오프라인에서 그대로 사용 → 메모리 로딩만, 네트워크 X)
+        BluetoothDeviceConfig.loadFromCache(getApplicationContext());
 
         startScan();
 

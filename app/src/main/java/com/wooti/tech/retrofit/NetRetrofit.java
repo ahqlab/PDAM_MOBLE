@@ -34,6 +34,7 @@ public class NetRetrofit {
 
     Retrofit retrofit = new Retrofit.Builder()
             //.baseUrl("http://211.169.248.220/")
+            //.baseUrl("http://www.thewoori8104.com/pdam/")
             .baseUrl("https://www.we8104.com/")
             //.baseUrl("http://www.wcc8104.com/")
             //.baseUrl("http://222.114.173.105:9312/web-template-mybatis/")

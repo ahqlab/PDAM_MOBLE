@@ -1,5 +1,6 @@
 package com.wooti.tech.retrofit.service;
 
+import com.wooti.tech.domain.BleDeviceMap;
 import com.wooti.tech.domain.CommonListResponse;
 import com.wooti.tech.domain.CommonResponse;
 import com.wooti.tech.domain.Device;
@@ -19,4 +20,8 @@ public interface LoginService {
 
     @GET("mobile/device/all/list")
     Call<CommonListResponse<Device>> getDeviceAllList();
+
+    // BLE 장비 매핑(blueNo↔MAC) 전체 목록
+    @GET("mobile/ble/device/map")
+    Call<CommonListResponse<BleDeviceMap>> getBleDeviceMap();
 }

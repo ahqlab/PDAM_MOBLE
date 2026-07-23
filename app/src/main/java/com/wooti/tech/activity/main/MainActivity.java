@@ -32,6 +32,7 @@ import com.wooti.tech.domain.Device;
 import com.wooti.tech.dialog.sharedPref.SharedPrefKeys;
 import com.wooti.tech.dialog.sharedPref.SharedPrefManager;
 import com.wooti.tech.util.NetworkStatus;
+import com.wooti.tech.util.util.BluetoothDeviceConfig;
 
 import java.util.List;
 
@@ -439,6 +440,10 @@ public class MainActivity extends BaseActivity<MainActivity> implements MainIn.V
         sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_DEVICE_NO, device.getTabletNo());
         sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_DEVICE_PASSWORD, device.getPassword());
         sharedPrefManager.putStringExtra(SharedPrefKeys.SHARED_BLUE_NO, device.getBluetoothNo());
+
+        // 로그인(네트워크 가용) 시점에 BLE 매핑을 서버에서 백그라운드로 갱신 → 캐시.
+        // BLE 스캔 경로와 무관(비동기)하며, 서버 무응답 시엔 기존 하드코딩/캐시가 그대로 쓰인다.
+        BluetoothDeviceConfig.refreshFromServerAsync(getApplicationContext());
     }
 
 

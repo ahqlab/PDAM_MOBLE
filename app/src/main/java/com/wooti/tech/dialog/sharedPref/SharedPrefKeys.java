@@ -23,6 +23,8 @@ public class SharedPrefKeys {
     public static final String SHARED_CROSS_SECTION = "SHARED_CROSS_SECTION";
 
     public static final String SHARED_BLUE_NO = "SHARED_BLUE_NO";
+    // BLE 장비 매핑(blueNo↔MAC) 서버 응답 캐시(JSON). 오프라인/서버무응답 대비.
+    public static final String SHARED_BLE_MAP_JSON = "SHARED_BLE_MAP_JSON";
     public static final String SHARED_DRILLING_DEPTH = "SHARED_DRILLING_DEPTH";
     public static final String SHARED_INTRUSCION_DEPTH = "SHARED_INTRUSCION_DEPTH";
 
