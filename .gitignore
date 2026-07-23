@@ -4,7 +4,11 @@
 ### Android ###
 # Gradle files
 .gradle/
-gradle/
+gradle/*
+!gradle/wrapper/
+gradle/wrapper/*
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
 key/
 build/
 
@@ -59,8 +63,6 @@ gen-external-apklibs
 .gradle/buildOutputCleanup/outputFiles.bin
 .idea/workspace.xml
 local.properties
-gradlew.bat
-gradlew
 .idea/modules/pdam_sdb.iml
 .idea/modules/app/pdam_sdb.app.unitTest.iml
 .idea/modules/app/pdam_sdb.app.main.iml
